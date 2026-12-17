@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aprende a leer el mercado | Gamma Proyect</title>
+  <meta name="description" content="Academia de análisis de gráficos y estructura de mercado en forex. Clases en vivo, mentor y un asistente que funciona como checklist de la estrategia. Contenido educativo.">
+  <meta name="theme-color" content="#0D0E11">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap">
+  <link rel="preload" as="image" href="assets/hero/hero-movil.webp" media="(max-width: 767px)" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/hero/1.webp" media="(min-width: 768px)" fetchpriority="high">
+  <link rel="stylesheet" href="style.css?v=20261219b">
+  <script src="plans-config.js?v=20261219a"></script>
+  <script src="script.js?v=20261219a" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header" data-header="overlay">
+    <a class="logo" data-header-brand href="index.html" aria-label="Inicio"><span data-brand>Gamma Proyect</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle__label">Menú</span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Principal">
+      <ul>
+        <li><a href="metodo.html">Método</a></li>
+        <li><a href="bot.html">Bot asistente</a></li>
+        <li><a href="planes.html">Planes</a></li>
+        <li><a href="afiliados.html">Afiliados</a></li>
+        <li><a href="recursos.html">Recursos</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+      </ul>
+      <a class="btn btn--outline-neon btn--pill" href="#clase-muestra">Clase de muestra</a>
+    </nav>
+  </header>
+
+  <main id="contenido">
+
+    <!-- 1. HERO · FONDO DE PANELES DE LUZ (la vela monolito queda aparcada, sin integrar) -->
+    <section class="hero hero--monolith" id="inicio" aria-labelledby="hero-title" data-hero data-hero-object="pending" data-hero-photo>
+      <div class="hero__bg" aria-hidden="true">
+        <picture>
+          <source media="(min-width: 768px)" srcset="assets/hero/1.webp" width="1344" height="756">
+          <img class="hero__photo" src="assets/hero/hero-movil.webp" width="756" height="1344" alt="" fetchpriority="high" decoding="async">
+        </picture>
+      </div>
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="hero__panels" aria-hidden="true">
+        <div class="hero__panel hero__panel--l">
+          <div class="hero__panel-body"></div>
+          <div class="hero__panel-tex"></div>
+          <svg class="hero__panel-halo" viewBox="0 0 100 100" preserveAspectRatio="none" focusable="false"><polyline points="70,0 100,84"/></svg>
+          <svg class="hero__panel-edge" viewBox="0 0 100 100" preserveAspectRatio="none" focusable="false">
+            <defs><linearGradient id="edge-g-l" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F4F0E8" stop-opacity=".25"/><stop offset=".6" stop-color="#F4F0E8" stop-opacity=".85"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient></defs>
+            <polyline class="e-low" points="100,84 0,100"/>
+            <polyline class="e-glow" points="70,0 100,84"/>
+            <polyline class="e-core" points="70,0 100,84" style="stroke:url(#edge-g-l)"/>
+          </svg>
+          <span class="hero__panel-flare"></span>
+        </div>
+        <div class="hero__panel hero__panel--r">
+          <div class="hero__panel-body"></div>
+          <div class="hero__panel-tex"></div>
+          <svg class="hero__panel-halo" viewBox="0 0 100 100" preserveAspectRatio="none" focusable="false"><polyline points="70,0 100,84"/></svg>
+          <svg class="hero__panel-edge" viewBox="0 0 100 100" preserveAspectRatio="none" focusable="false">
+            <defs><linearGradient id="edge-g-r" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F4F0E8" stop-opacity=".25"/><stop offset=".6" stop-color="#F4F0E8" stop-opacity=".85"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient></defs>
+            <polyline class="e-low" points="100,84 0,100"/>
+            <polyline class="e-glow" points="70,0 100,84"/>
+            <polyline class="e-core" points="70,0 100,84" style="stroke:url(#edge-g-r)"/>
+          </svg>
+          <span class="hero__panel-flare"></span>
+        </div>
+      </div>
+      <div class="hero__scene" aria-hidden="true">
+        <svg class="hero__floor" viewBox="0 0 100 100" preserveAspectRatio="xMidYMax slice" focusable="false"><g class="hero__floor-lines"><path d="M50 55 L-30 100"/><path d="M50 55 L-5 100"/><path d="M50 55 L15 100"/><path d="M50 55 L32 100"/><path d="M50 55 L44 100"/><path d="M50 55 L56 100"/><path d="M50 55 L68 100"/><path d="M50 55 L85 100"/><path d="M50 55 L105 100"/><path d="M50 55 L130 100"/><path d="M0 60 H100"/><path d="M0 68 H100"/><path d="M0 79 H100"/><path d="M0 94 H100"/></g></svg>
+        <svg class="hero__candles-depth" viewBox="0 0 100 100" preserveAspectRatio="xMidYMax slice" focusable="false">
+          <g class="hero__layer hero__layer--far" data-depth="1"><rect x="34" y="51" width="1.1" height="3"/><path d="M34.55 49v2M34.55 54v2"/><rect x="38" y="50" width="1.1" height="4"/><path d="M38.55 48v2M38.55 54v2"/><rect x="42" y="52" width="1.1" height="2.5"/><path d="M42.55 50v2M42.55 54.5v2"/><rect x="46" y="49" width="1.1" height="4.5"/><path d="M46.55 47v2M46.55 53.5v2"/><rect x="54" y="50" width="1.1" height="3.5"/><path d="M54.55 48v2M54.55 53.5v2"/><rect x="58" y="51" width="1.1" height="3"/><path d="M58.55 49v2M58.55 54v2"/><rect x="62" y="49.5" width="1.1" height="4"/><path d="M62.55 47.5v2M62.55 53.5v2"/><rect x="66" y="52" width="1.1" height="2.5"/><path d="M66.55 50v2M66.55 54.5v2"/></g>
+          <g class="hero__layer hero__layer--mid" data-depth="2"><rect x="22" y="58" width="1.8" height="6"/><path d="M22.9 55v3M22.9 64v3"/><rect x="29" y="56" width="1.8" height="8"/><path d="M29.9 53v3M29.9 64v3"/><rect x="71" y="57" width="1.8" height="7"/><path d="M71.9 54v3M71.9 64v3"/><rect x="78" y="59" width="1.8" height="5"/><path d="M78.9 56v3M78.9 64v3"/><rect x="84" y="55" width="1.8" height="9"/><path d="M84.9 52v3M84.9 64v3"/></g>
+          <g class="hero__layer hero__layer--near" data-depth="3"><rect x="8" y="72" width="3" height="12"/><path d="M9.5 67v5M9.5 84v5"/><rect x="16" y="68" width="3" height="16"/><path d="M17.5 63v5M17.5 84v5"/><rect x="82" y="70" width="3" height="14"/><path d="M83.5 65v5M83.5 84v5"/><rect x="90" y="74" width="3" height="10"/><path d="M91.5 69v5M91.5 84v5"/></g>
+        </svg>
+      </div>
+      <div class="hero__hud" aria-hidden="true">
+        <span class="hero__ticks hero__ticks--l"></span><span class="hero__ticks hero__ticks--r"></span>
+        <span class="hero__readout hero__readout--tl">ESTRUCTURA</span>
+        <span class="hero__readout hero__readout--tr">NIVELES</span>
+        <span class="hero__scan"></span>
+      </div>
+      <div class="hero__ghost" aria-hidden="true">
+        <svg viewBox="0 0 120 60" preserveAspectRatio="xMidYMax slice" focusable="false"><g><rect x="8" y="24" width="6" height="22"/><path d="M11 16v8M11 46v6"/><rect x="26" y="30" width="6" height="14"/><path d="M29 22v8M29 44v7"/><rect x="44" y="18" width="6" height="26"/><path d="M47 10v8M47 44v8"/><rect x="62" y="26" width="6" height="18"/><path d="M65 18v8M65 44v6"/><rect x="80" y="14" width="6" height="30"/><path d="M83 6v8M83 44v8"/><rect x="98" y="22" width="6" height="20"/><path d="M101 14v8M101 42v7"/></g></svg>
+      </div>
+      <figure class="hero__monolith" data-stagger-item>
+        <picture>
+          <source type="image/avif" srcset="assets/hero/vela-900.avif 900w, assets/hero/vela-1600.avif 1600w" sizes="(max-width: 767px) 100vw, 60vw">
+          <source type="image/webp" srcset="assets/hero/vela-900.webp 900w, assets/hero/vela-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 60vw">
+          <img class="hero__candle" src="assets/hero/vela-1600.webp" width="1600" height="2000" alt="" loading="lazy" decoding="async">
+        </picture>
+        <video class="hero__loop" data-hero-loop data-src="assets/hero/vela-loop.webm" poster="assets/hero/vela-poster.webp" width="1600" height="2000" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" hidden></video>
+        <span class="hero__specular" aria-hidden="true"></span>
+        <span class="hero__reflection" aria-hidden="true"></span>
+      </figure>
+      <div class="hero__content">
+        <div class="hero__head" data-stagger-item>
+          <h1 id="hero-title" class="hero__brand">
+            <span class="sr-only" data-brand>Gamma Proyect</span>
+            <span class="hero__mark" aria-hidden="true">G<span class="hero__dot">·</span>A<span class="hero__dot">·</span>M<span class="hero__dot">·</span>M<span class="hero__dot">·</span>A</span>
+          </h1>
+          <p class="hero__sub-brand" aria-hidden="true">PROYECT</p>
+        </div>
+        <p class="hero__lede" data-stagger-item>Educación y formación en análisis de mercado. Vuélvete especialista.</p>
+        <div class="hero__actions" data-stagger-item>
+          <a class="btn btn--primary btn--pill" href="#clase-muestra">Recibir clase de muestra <span class="btn__arrow" aria-hidden="true">→</span></a>
+          <a class="btn btn--ghost btn--pill" href="planes.html">Ver planes</a>
+        </div>
+      </div>
+      <div class="trust-strip hero__trust sec--graphite" role="note" aria-label="Aviso de riesgo">
+        <p class="risk-note">El trading conlleva riesgo. Contenido educativo, no es consejo de inversión.</p>
+      </div>
+    </section>
+
+    <!-- 4. EL MÉTODO -->
+    <section class="sec sec--graphite method" id="metodo" aria-labelledby="metodo-title" data-reveal>
+      <p class="sec__label">/ 01 · El método</p>
+      <h2 id="metodo-title" class="sec__title">Cuatro pilares, cada uno apoyado en el anterior.</h2>
+      <div class="method-stage">
+        <svg class="method-progress" viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+          <path class="method-progress__path" data-draw d="M2 38 L26 30 L28 24 L52 18 L54 12 L78 7 L80 3 L98 2"/>
+        </svg>
+      <ol class="method-stairs">
+        <li class="method-card" data-step="1">
+          <h3 class="method-card__head">
+            <button class="method-card__toggle" type="button" aria-expanded="false" aria-controls="pilar-estructura">
+              <svg class="draw-line" viewBox="0 0 120 40" aria-hidden="true" focusable="false"><path data-draw d="M2 32 L22 24 L36 28 L58 12 L74 18 L98 6 L118 10"/></svg>
+              <span class="method-card__title">Estructura de mercado</span>
+              <span class="method-card__short">Cómo leer máximos, mínimos y cambios de dirección.</span>
+            </button>
+          </h3>
+          <div class="method-card__panel" id="pilar-estructura" hidden>
+            <p>La estructura describe cómo se ordenan los máximos y mínimos del precio. Leerla permite saber si el mercado avanza, retrocede o cambia de dirección, y qué haría falta para que esa lectura deje de ser válida.</p>
+            <p class="method-card__example"><span class="method-card__example-label">Ejemplo educativo</span> Un máximo más alto seguido de un mínimo más alto describe una estructura alcista. Si el precio rompe ese último mínimo, la lectura cambia.</p>
+            <a href="metodo.html#estructura">Ver el pilar</a>
+          </div>
+        </li>
+        <li class="method-card" data-step="2">
+          <h3 class="method-card__head">
+            <button class="method-card__toggle" type="button" aria-expanded="false" aria-controls="pilar-niveles">
+              <svg class="draw-line" viewBox="0 0 120 40" aria-hidden="true" focusable="false"><path data-draw d="M2 30 L40 30 L52 12 L78 12 L90 30 L118 30"/></svg>
+              <span class="method-card__title">Niveles</span>
+              <span class="method-card__short">Dónde el precio ya reaccionó y por qué puede volver a hacerlo.</span>
+            </button>
+          </h3>
+          <div class="method-card__panel" id="pilar-niveles" hidden>
+            <p>Un nivel es una zona donde el precio reaccionó varias veces. Se apoya en la estructura: sin saber hacia dónde va el mercado, un nivel es solo una línea en el gráfico.</p>
+            <p class="method-card__example"><span class="method-card__example-label">Ejemplo educativo</span> Una zona donde el precio rebotó dos veces es candidata a volver a reaccionar. Se estudia qué ocurre al llegar, no se da por hecho.</p>
+            <a href="metodo.html#niveles">Ver el pilar</a>
+          </div>
+        </li>
+        <li class="method-card" data-step="3">
+          <h3 class="method-card__head">
+            <button class="method-card__toggle" type="button" aria-expanded="false" aria-controls="pilar-confluencia">
+              <svg class="draw-line" viewBox="0 0 120 40" aria-hidden="true" focusable="false"><path data-draw d="M2 8 C30 8 30 32 60 32 S90 8 118 8"/></svg>
+              <span class="method-card__title">Confluencia</span>
+              <span class="method-card__short">Cuándo varias señales independientes coinciden en la misma zona.</span>
+            </button>
+          </h3>
+          <div class="method-card__panel" id="pilar-confluencia" hidden>
+            <p>La confluencia aparece cuando señales distintas apuntan a la misma zona. Se apoya en estructura y niveles: cuantas más condiciones independientes coinciden, más sólido es el argumento, aunque nunca es una certeza.</p>
+            <p class="method-card__example"><span class="method-card__example-label">Ejemplo educativo</span> Un nivel previo, una estructura definida y una vela de confirmación en el mismo punto forman un escenario con más argumentos que cada señal por separado.</p>
+            <a href="metodo.html#confluencia">Ver el pilar</a>
+          </div>
+        </li>
+        <li class="method-card" data-step="4">
+          <h3 class="method-card__head">
+            <button class="method-card__toggle" type="button" aria-expanded="false" aria-controls="pilar-riesgo">
+              <svg class="draw-line" viewBox="0 0 120 40" aria-hidden="true" focusable="false"><path data-draw d="M2 34 L118 34 M2 6 L118 6 M2 20 L118 20"/></svg>
+              <span class="method-card__title">Gestión del riesgo</span>
+              <span class="method-card__short">Cuánto se arriesga y en qué punto la idea deja de ser válida.</span>
+            </button>
+          </h3>
+          <div class="method-card__panel" id="pilar-riesgo" hidden>
+            <p>Gestionar el riesgo es decidir de antemano cuánto se está dispuesto a perder y dónde queda invalidada la idea. Sostiene a los otros tres pilares: sin esto, ningún análisis es suficiente.</p>
+            <p class="method-card__example"><span class="method-card__example-label">Ejemplo educativo</span> Se define el punto de invalidación antes de entrar y se ajusta el tamaño de la operación para que una equivocación sea asumible.</p>
+            <a href="metodo.html#riesgo">Ver el pilar</a>
+          </div>
+        </li>
+      </ol>
+      </div>
+    </section>
+
+    <!-- 5b. ECOSISTEMA -->
+    <section class="sec sec--graphite ecosystem eco-sync" id="ecosistema" aria-labelledby="eco-title" data-reveal>
+      <p class="sec__label">/ 02 · Ecosistema</p>
+      <h2 id="eco-title" class="sec__title">Todo el sistema en un solo lugar.</h2>
+      <p class="sec__note">Vista previa de la plataforma con datos de ejemplo.</p>
+      <div class="eco-sync__layout">
+        <ol class="eco-sync__list">
+          <li class="eco-step" data-eco-step>
+            <article data-eco-view class="eco-view eco-window" role="group" aria-label="Vista previa: Portal de formación">
+              <span class="hud hud--tl" aria-hidden="true"></span><span class="hud hud--tr" aria-hidden="true"></span><span class="hud hud--bl" aria-hidden="true"></span><span class="hud hud--br" aria-hidden="true"></span>
+              <header class="eco-window__bar">
+                <h3 class="eco-window__title">Portal de formación</h3>
+                <span class="badge badge--preview">Vista previa</span>
+              </header>
+              <div class="eco-window__body">
+                <ul class="eco-modules">
+                  <li><span>01 · Estructura de mercado</span><span class="eco-progress" role="progressbar" aria-valuemin="0" aria-valuemax="5" aria-valuenow="5" aria-label="Estructura de mercado: 5 de 5 lecciones"><i style="width:100%"></i></span><span class="eco-count">5 / 5</span></li>
+                  <li><span>02 · Niveles</span><span class="eco-progress" role="progressbar" aria-valuemin="0" aria-valuemax="5" aria-valuenow="3" aria-label="Niveles: 3 de 5 lecciones"><i style="width:60%"></i></span><span class="eco-count">3 / 5</span></li>
+                  <li><span>03 · Confluencia</span><span class="eco-progress" role="progressbar" aria-valuemin="0" aria-valuemax="5" aria-valuenow="1" aria-label="Confluencia: 1 de 5 lecciones"><i style="width:20%"></i></span><span class="eco-count">1 / 5</span></li>
+                  <li><span>04 · Gestión del riesgo</span><span class="eco-progress" role="progressbar" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0" aria-label="Gestión del riesgo: 0 de 5 lecciones"><i style="width:0"></i></span><span class="eco-count">0 / 5</span></li>
+                </ul>
+              </div>
+            </article>
+          </li>
+          <li class="eco-step" data-eco-step>
+            <article data-eco-view class="eco-view eco-window" role="group" aria-label="Vista previa: Clases en vivo">
+              <span class="hud hud--tl" aria-hidden="true"></span><span class="hud hud--tr" aria-hidden="true"></span><span class="hud hud--bl" aria-hidden="true"></span><span class="hud hud--br" aria-hidden="true"></span>
+              <header class="eco-window__bar">
+                <h3 class="eco-window__title">Clases en vivo</h3>
+                <span class="badge badge--preview">Vista previa</span>
+              </header>
+              <div class="eco-window__body">
+                <div class="eco-player" aria-hidden="true"><span class="eco-player__play"></span><span class="eco-player__bar"><i></i></span></div>
+                <ul class="eco-agenda">
+                  <li><span class="eco-agenda__when">Jue · 19:00</span> Lectura de estructura en marco mayor</li>
+                  <li><span class="eco-agenda__when">Sáb · 11:00</span> Niveles: dónde reaccionó el precio</li>
+                  <li><span class="eco-agenda__when">Mar · 19:00</span> Plan de invalidación, paso a paso</li>
+                </ul>
+              </div>
+            </article>
+          </li>
+          <li class="eco-step" data-eco-step>
+            <article data-eco-view class="eco-view eco-window eco-window--featured" role="group" aria-label="Vista previa: Bot asistente">
+              <span class="hud hud--tl" aria-hidden="true"></span><span class="hud hud--tr" aria-hidden="true"></span><span class="hud hud--bl" aria-hidden="true"></span><span class="hud hud--br" aria-hidden="true"></span>
+              <header class="eco-window__bar">
+                <h3 class="eco-window__title">Bot asistente</h3>
+                <span class="badge badge--preview">Vista previa</span>
+              </header>
+              <div class="eco-window__body">
+                <ul class="eco-checklist">
+                  <li data-state="ok">Tendencia del marco mayor definida</li>
+                  <li data-state="ok">Precio en un nivel relevante</li>
+                  <li data-state="ok">Cambio de estructura confirmado</li>
+                  <li data-state="pending">Punto de invalidación marcado</li>
+                </ul>
+                <p class="eco-score">7 de 10 condiciones cumplidas</p>
+                <a class="btn btn--primary" href="#bot">Ver el bot</a>
+              </div>
+            </article>
+          </li>
+          <li class="eco-step" data-eco-step>
+            <article data-eco-view class="eco-view eco-window" role="group" aria-label="Vista previa: Coaching">
+              <span class="hud hud--tl" aria-hidden="true"></span><span class="hud hud--tr" aria-hidden="true"></span><span class="hud hud--bl" aria-hidden="true"></span><span class="hud hud--br" aria-hidden="true"></span>
+              <header class="eco-window__bar">
+                <h3 class="eco-window__title">Coaching</h3>
+                <span class="badge badge--preview">Vista previa</span>
+              </header>
+              <div class="eco-window__body">
+                <ul class="eco-sessions">
+                  <li><span class="eco-sessions__when">Sesión 03</span> Revisión de puntos de invalidación</li>
+                  <li><span class="eco-sessions__when">Sesión 02</span> Lectura de estructura en tres marcos</li>
+                </ul>
+                <p class="eco-notes"><span class="eco-notes__label">Nota de seguimiento</span> Practicar el marcado de la invalidación antes de definir el tamaño de la operación.</p>
+              </div>
+            </article>
+          </li>
+        </ol>
+      </div>
+      <ul class="solidity-strip" aria-label="Compromisos del servicio" hidden>
+        <li>Clases en vivo semanales</li>
+        <li>Soporte por WhatsApp en horario definido</li>
+        <li>Material actualizado</li>
+      </ul>
+    </section>
+
+    <!-- 6. EL BOT ASISTENTE -->
+    <section class="sec sec--bone" id="bot" aria-labelledby="bot-title" data-reveal>
+      <p class="sec__label">/ 03 · Bot asistente</p>
+      <h2 id="bot-title" class="sec__title">Un checklist de tu estrategia, no una predicción.</h2>
+      <p class="sec__lede">El bot revisa si se cumplen las condiciones de la estrategia y te lo muestra de forma ordenada. La decisión sigue siendo tuya.</p>
+      <div class="bot-terminal" data-bot>
+        <div class="bot-terminal__head">
+          <span class="badge badge--demo">Demo · datos de ejemplo</span>
+          <span class="badge badge--premium">Solo en plan Premium</span>
+        </div>
+        <ul class="bot-terminal__list" aria-label="Condiciones de la estrategia">
+          <li class="bot-cond" data-state="ok">Tendencia del marco mayor definida</li>
+          <li class="bot-cond" data-state="ok">Precio en un nivel relevante</li>
+          <li class="bot-cond" data-state="ok">Cambio de estructura confirmado</li>
+          <li class="bot-cond" data-state="ok">Retesteo del nivel</li>
+          <li class="bot-cond" data-state="ok">Confluencia con un segundo nivel</li>
+          <li class="bot-cond" data-state="ok">Vela de confirmación</li>
+          <li class="bot-cond" data-state="ok">Sesión con liquidez adecuada</li>
+          <li class="bot-cond" data-state="pending">Relación riesgo/beneficio definida</li>
+          <li class="bot-cond" data-state="pending">Sin noticia de alto impacto próxima</li>
+          <li class="bot-cond" data-state="pending">Punto de invalidación marcado</li>
+        </ul>
+        <div class="bot-bar" role="progressbar" aria-valuemin="0" aria-valuemax="10" aria-valuenow="7" aria-label="Condiciones cumplidas">
+          <div class="bot-bar__fill" data-bot-fill style="width:70%"></div>
+        </div>
+        <p class="bot-score" data-bot-score aria-live="polite">7 de 10 condiciones cumplidas</p>
+        <button class="btn btn--glass" type="button" data-bot-reset>Reiniciar demo</button>
+      </div>
+      <p class="sec__note">Interfaz ilustrativa. No indica probabilidad de acierto ni constituye una recomendación.</p>
+      <a class="btn btn--ghost" href="bot.html">Conocer el bot</a>
+    </section>
+
+    <!-- 7. PLANES -->
+    <section class="sec sec--graphite plans" id="planes" aria-labelledby="planes-title" data-reveal>
+      <p class="sec__label">/ 04 · Planes</p>
+      <h2 id="planes-title" class="sec__title">Elige cómo quieres aprender.</h2>
+      <p class="sec__lede">Empieza gratis y pasa a un plan de pago cuando quieras más acompañamiento.</p>
+      <div class="billing-toggle" data-billing-toggle role="group" aria-label="Periodo de facturación" hidden>
+        <button class="billing-toggle__btn" type="button" data-billing="monthly" aria-pressed="true">Mensual</button>
+        <button class="billing-toggle__btn" type="button" data-billing="yearly" aria-pressed="false">Anual</button>
+      </div>
+      <div class="plans-grid" data-plans>
+        <article class="plan-card plan-card--basic" data-plan="basic" aria-labelledby="plan-basic-name">
+          <span class="hud hud--tl" aria-hidden="true"></span><span class="hud hud--tr" aria-hidden="true"></span>
+          <header class="plan-card__head">
+            <h3 id="plan-basic-name" class="plan-card__name" data-plan-field="name">Básico</h3>
+            <p class="plan-card__audience">Para conocer la academia y empezar a leer el gráfico.</p>
+            <p class="plan-card__price"><span class="price__amount" data-plan-field="amount">Gratis</span> <span class="price__unit" data-plan-field="unit" hidden></span></p>
+            <p class="plan-card__price-annual" data-plan-annual hidden><span data-plan-field="annual"></span> USD / año</p>
+          </header>
+          <ul class="plan-card__list">
+            <li>Comunidad</li>
+            <li>Clases en vivo grupales</li>
+          </ul>
+          <p class="plan-card__note">Las clases en vivo del plan Básico no se graban.</p>
+          <a class="btn btn--ghost btn--pill plan-card__cta" data-plan-cta href="#clase-muestra" data-plan-field="ctaLabel">Empezar gratis</a>
+        </article>
+        <article class="plan-card plan-card--pro plan-card--featured" data-plan="pro" aria-labelledby="plan-pro-name">
+          <span class="hud hud--tl" aria-hidden="true"></span><span class="hud hud--tr" aria-hidden="true"></span>
+          <header class="plan-card__head">
+            <h3 id="plan-pro-name" class="plan-card__name" data-plan-field="name">Pro</h3>
+            <span class="plan-card__tag">Recomendado</span>
+            <p class="plan-card__audience">Para estudiar con método y practicar con el checklist.</p>
+            <p class="plan-card__price"><span class="price__amount" data-plan-field="amount">50</span> <span class="price__unit" data-plan-field="unit">USD / mes</span></p>
+            <p class="plan-card__price-annual" data-plan-annual hidden><span data-plan-field="annual"></span> USD / año</p>
+          </header>
+          <ul class="plan-card__list">
+            <li class="plan-card__inherit">Todo lo del Básico, más:</li>
+            <li>Material grabado: portal de formación por pilares</li>
+            <li>Bot asistente (checklist de la estrategia) <span class="plan-card__limit">· condiciones de uso: <span data-plan-limit="botUsage">por definir</span></span></li>
+            <li>Canal privado de preguntas con respuesta</li>
+            <li>Sesiones grupales de análisis en vivo solo para miembros Pro</li>
+          </ul>
+          <a class="btn btn--primary btn--pill plan-card__cta" data-plan-cta href="#planes" data-plan-field="ctaLabel">Elegir Pro</a>
+        </article>
+        <article class="plan-card plan-card--vip" data-plan="vip" aria-labelledby="plan-vip-name">
+          <span class="hud hud--tl" aria-hidden="true"></span><span class="hud hud--tr" aria-hidden="true"></span>
+          <header class="plan-card__head">
+            <h3 id="plan-vip-name" class="plan-card__name" data-plan-field="name">VIP</h3>
+            <p class="plan-card__audience">Para quien busca revisión personalizada de sus análisis.</p>
+            <p class="plan-card__price"><span class="price__amount" data-plan-field="amount">100</span> <span class="price__unit" data-plan-field="unit">USD / mes</span></p>
+            <p class="plan-card__price-annual" data-plan-annual hidden><span data-plan-field="annual"></span> USD / año</p>
+          </header>
+          <ul class="plan-card__list">
+            <li class="plan-card__inherit">Todo lo de Pro, más:</li>
+            <li>Sesión 1 a 1 al mes, con límite: <span class="plan-card__limit"><span data-plan-limit="oneToOnePerMonth">1</span> por mes, revisión de tus análisis</span></li>
+            <li>Acceso anticipado a nuevas funciones del bot</li>
+            <li>Soporte prioritario</li>
+          </ul>
+          <a class="btn btn--ghost btn--pill plan-card__cta" data-plan-cta href="#planes" data-plan-field="ctaLabel">Elegir VIP</a>
+        </article>
+      </div>
+      <p class="plans-status" data-plan-status role="status" aria-live="polite" hidden>El pago de los planes de suscripción aún no está disponible.</p>
+      <p class="plans-notice">Precios en USD, facturación mensual. Contenido educativo: no constituye asesoría de inversión ni garantiza resultados. <a href="legal.html#reembolsos" data-refund-url>Política de reembolso</a>.</p>
+      <a class="btn btn--ghost" href="planes.html">Comparar planes en detalle</a>
+    </section>
+
+    <!-- 8. LO QUE DICEN LOS ALUMNOS -->
+    <section class="sec sec--bone" id="alumnos" aria-labelledby="alumnos-title" data-reveal>
+      <p class="sec__label">/ 05 · Alumnos</p>
+      <h2 id="alumnos-title" class="sec__title">Lo que dicen los alumnos.</h2>
+      <figure class="testimonial-feature" data-review>
+        <div class="testimonial-feature__media">
+          <div class="media-placeholder" role="img" aria-label="Espacio reservado para la imagen de la reseña"><span class="media-placeholder__label">Espacio para imagen, fotograma o pieza gráfica</span></div>
+        </div>
+        <div class="testimonial-feature__body">
+        <span class="badge badge--sample">Ejemplo</span>
+        <blockquote class="testimonial-feature__quote"><p>Antes entraba por intuición. Ahora sé qué tiene que pasar para que mi idea siga siendo válida.</p></blockquote>
+        <figcaption class="testimonial-feature__who">Alumno A. · Perú</figcaption>
+        </div>
+      </figure>
+      <p class="sec__note">Texto de muestra hasta contar con testimonios reales y su consentimiento.</p>
+      <a class="btn btn--ghost" href="resenas.html" data-reviews-url="resenas.html">Ver más reseñas</a>
+    </section>
+
+    <!-- 9. CLASE DE MUESTRA GRATUITA -->
+    <section class="sec sec--bone sample-class" id="clase-muestra" aria-labelledby="muestra-title" data-reveal>
+      <p class="sec__label">/ 06 · Clase de muestra</p>
+      <h2 id="muestra-title" class="sec__title">Mira una clase real, gratis.</h2>
+      <div class="sample-class__grid">
+        <figure class="sample-class__video" aria-label="Espacio reservado para la clase de muestra">
+          <div class="ph" data-ph="clase">Clase de muestra · voz y pantalla</div>
+        </figure>
+        <div class="sample-class__side">
+          <div class="mentor-slot" role="img" aria-label="Avatar ilustrado del mentor (espacio reservado)">
+            <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect x="1" y="1" width="62" height="62"/><path d="M12 48 L24 34 L34 40 L52 16"/></svg>
+            <span>Tu mentor</span>
+          </div>
+          <form class="lead-form" data-lead-form data-endpoint="" novalidate>
+            <label for="lead-email">Correo electrónico</label>
+            <input id="lead-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="lead-error">
+            <input class="hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <label class="lead-form__consent">
+              <input name="consent" type="checkbox" required>
+              <span>Acepto la <a href="legal.html#privacidad">política de privacidad</a> y recibir la clase en mi correo.</span>
+            </label>
+            <p id="lead-error" class="form-error" role="alert" hidden></p>
+            <button class="btn btn--primary" type="submit">Recibir la clase de muestra</button>
+            <p class="form-status" aria-live="polite"></p>
+          </form>
+          <div class="sample-class__call" data-booking data-booking-url="" data-booking-whatsapp="">
+            <p>¿Prefieres hablar con el equipo? Agenda una llamada.</p>
+            <a class="btn btn--ghost" data-booking-link href="#clase-muestra">Agendar una llamada</a>
+            <p class="sec__note">La llamada es informativa sobre la academia. No incluye recomendaciones de inversión.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. AFILIADOS -->
+    <section class="sec sec--graphite sec--short" id="afiliados" aria-labelledby="afiliados-title" data-reveal>
+      <p class="sec__label">/ 07 · Afiliados</p>
+      <h2 id="afiliados-title" class="sec__title">Recomienda la academia y recibe una comisión.</h2>
+      <p class="sec__lede">Programa de un solo nivel: comisión por cada suscripción pagada que traigas. No se paga por reclutar a otros afiliados.</p>
+      <a class="btn btn--ghost" href="afiliados.html">Ver el programa</a>
+    </section>
+
+    <!-- 11. FAQ -->
+    <section class="sec sec--bone" id="faq" aria-labelledby="faq-title" data-reveal>
+      <p class="sec__label">/ 08 · Preguntas frecuentes</p>
+      <h2 id="faq-title" class="sec__title">Preguntas frecuentes.</h2>
+      <div class="faq">
+        <div class="faq__item">
+          <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-a1">¿Garantizan ganancias?</button></h3>
+          <div class="faq__a" id="faq-a1" hidden><p>No. El trading conlleva riesgo y se puede perder capital. La academia es educativa: enseña a analizar y a gestionar el riesgo, no ofrece resultados asegurados ni consejo de inversión.</p></div>
+        </div>
+        <div class="faq__item">
+          <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-a2">¿Qué aprendo exactamente?</button></h3>
+          <div class="faq__a" id="faq-a2" hidden><p>Estructura de mercado, niveles, confluencia y gestión del riesgo, aplicados a forex. El temario completo está visible en la página del método.</p></div>
+        </div>
+        <div class="faq__item">
+          <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-a3">¿Cómo son las clases en vivo?</button></h3>
+          <div class="faq__a" id="faq-a3" hidden><p>Se hacen con voz y pantalla. El mentor analiza el gráfico y explica el escenario y su invalidación. No da órdenes de entrada personalizadas.</p></div>
+        </div>
+        <div class="faq__item">
+          <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-a4">¿Qué hace el bot asistente?</button></h3>
+          <div class="faq__a" id="faq-a4" hidden><p>Es un checklist de la estrategia: indica cuántas condiciones se cumplen, por ejemplo 7 de 10. No predice resultados. Está disponible en el plan Premium.</p></div>
+        </div>
+        <div class="faq__item">
+          <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-a5">¿Necesito experiencia previa?</button></h3>
+          <div class="faq__a" id="faq-a5" hidden><p>No. El material parte de cero y avanza por pilares.</p></div>
+        </div>
+        <div class="faq__item">
+          <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-a6">¿Cómo se paga y cuál es la política de reembolso?</button></h3>
+          <div class="faq__a" id="faq-a6" hidden><p>La suscripción es mensual. Los medios de pago y las condiciones de reembolso se publicarán en la página legal antes del lanzamiento.</p></div>
+        </div>
+        <div class="faq__item">
+          <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-a7">¿Enseñan opciones binarias?</button></h3>
+          <div class="faq__a" id="faq-a7" hidden><p>El foco público es forex y análisis técnico. Cada persona es responsable de cumplir la normativa de su país.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. CTA FINAL -->
+    <section class="sec sec--graphite final-cta" aria-labelledby="cta-title" data-reveal>
+      <h2 id="cta-title" class="sec__title">Empieza por entender el porqué.</h2>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="#clase-muestra">Ver clase de muestra</a>
+        <a class="btn btn--glass" href="planes.html">Ver planes</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer sec--graphite">
+    <div class="site-footer__top">
+      <a class="logo" href="index.html"><span data-brand>Gamma Proyect</span></a>
+      <nav aria-label="Pie">
+        <ul>
+          <li><a href="metodo.html">Método</a></li>
+          <li><a href="bot.html">Bot asistente</a></li>
+          <li><a href="planes.html">Planes</a></li>
+          <li><a href="afiliados.html">Afiliados</a></li>
+          <li><a href="recursos.html">Recursos</a></li>
+          <li><a href="legal.html">Legal y riesgo</a></li>
+          <li><a href="legal.html#terminos">Términos</a></li>
+          <li><a href="legal.html#privacidad">Privacidad</a></li>
+          <li><a href="faq.html">FAQ y contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+    <address class="company-data">
+      <span><strong>Razón social:</strong> <mark class="todo">por definir</mark></span>
+      <span><strong>RUC:</strong> <mark class="todo">por definir</mark></span>
+      <span><strong>Soporte:</strong> <mark class="todo">correo y horario por definir</mark></span>
+    </address>
+    <aside class="risk-banner" aria-label="Aviso de riesgo">
+      <strong>Aviso de riesgo.</strong> Operar en mercados financieros conlleva un alto riesgo y puede resultar en la pérdida de todo el capital. Nada de lo publicado en este sitio es seguro ni constituye consejo de inversión o recomendación personalizada. El contenido es únicamente educativo. Los resultados pasados no anticipan resultados futuros.
+    </aside>
+    <p class="site-footer__legal">&copy; <span data-year>2026</span> <span data-brand>Gamma Proyect</span>. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>

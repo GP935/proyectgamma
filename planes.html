@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Planes | Gamma Proyect</title>
+  <meta name="description" content="Compara los planes Básico, Pro y VIP: clases en vivo, material grabado, bot asistente y sesiones 1 a 1. Contenido educativo.">
+  <meta name="theme-color" content="#0D0E11">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="style.css?v=20261219b">
+  <script src="plans-config.js?v=20261219a"></script>
+  <script src="script.js?v=20261219a" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header" data-header="solid">
+    <a class="logo" data-header-brand href="index.html" aria-label="Inicio"><span data-brand>Gamma Proyect</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle__label">Menú</span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Principal">
+      <ul>
+        <li><a href="metodo.html">Método</a></li>
+        <li><a href="bot.html">Bot asistente</a></li>
+        <li><a href="planes.html" aria-current="page">Planes</a></li>
+        <li><a href="afiliados.html">Afiliados</a></li>
+        <li><a href="recursos.html">Recursos</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+      </ul>
+      <a class="btn btn--outline-neon btn--pill" href="index.html#clase-muestra">Clase de muestra</a>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section class="sec sec--graphite plans plans--page" id="planes" aria-labelledby="planes-title">
+      <p class="sec__label">Planes</p>
+      <h1 id="planes-title" class="sec__title">Elige cómo quieres aprender.</h1>
+      <p class="sec__lede">Empieza gratis y pasa a un plan de pago cuando quieras más acompañamiento.</p>
+      <div class="billing-toggle" data-billing-toggle role="group" aria-label="Periodo de facturación" hidden>
+        <button class="billing-toggle__btn" type="button" data-billing="monthly" aria-pressed="true">Mensual</button>
+        <button class="billing-toggle__btn" type="button" data-billing="yearly" aria-pressed="false">Anual</button>
+      </div>
+      <div class="plans-grid" data-plans>
+        <article class="plan-card plan-card--basic" data-plan="basic" aria-labelledby="plan-basic-name">
+          <span class="hud hud--tl" aria-hidden="true"></span><span class="hud hud--tr" aria-hidden="true"></span>
+          <header class="plan-card__head">
+            <h3 id="plan-basic-name" class="plan-card__name" data-plan-field="name">Básico</h3>
+            <p class="plan-card__audience">Para conocer la academia y empezar a leer el gráfico.</p>
+            <p class="plan-card__price"><span class="price__amount" data-plan-field="amount">Gratis</span> <span class="price__unit" data-plan-field="unit" hidden></span></p>
+            <p class="plan-card__price-annual" data-plan-annual hidden><span data-plan-field="annual"></span> USD / año</p>
+          </header>
+          <ul class="plan-card__list">
+            <li>Comunidad</li>
+            <li>Clases en vivo grupales</li>
+          </ul>
+          <p class="plan-card__note">Las clases en vivo del plan Básico no se graban.</p>
+          <a class="btn btn--ghost btn--pill plan-card__cta" data-plan-cta href="index.html#clase-muestra" data-plan-field="ctaLabel">Empezar gratis</a>
+        </article>
+        <article class="plan-card plan-card--pro plan-card--featured" data-plan="pro" aria-labelledby="plan-pro-name">
+          <span class="hud hud--tl" aria-hidden="true"></span><span class="hud hud--tr" aria-hidden="true"></span>
+          <header class="plan-card__head">
+            <h3 id="plan-pro-name" class="plan-card__name" data-plan-field="name">Pro</h3>
+            <span class="plan-card__tag">Recomendado</span>
+            <p class="plan-card__audience">Para estudiar con método y practicar con el checklist.</p>
+            <p class="plan-card__price"><span class="price__amount" data-plan-field="amount">50</span> <span class="price__unit" data-plan-field="unit">USD / mes</span></p>
+            <p class="plan-card__price-annual" data-plan-annual hidden><span data-plan-field="annual"></span> USD / año</p>
+          </header>
+          <ul class="plan-card__list">
+            <li class="plan-card__inherit">Todo lo del Básico, más:</li>
+            <li>Material grabado: portal de formación por pilares</li>
+            <li>Bot asistente (checklist de la estrategia) <span class="plan-card__limit">· condiciones de uso: <span data-plan-limit="botUsage">por definir</span></span></li>
+            <li>Canal privado de preguntas con respuesta</li>
+            <li>Sesiones grupales de análisis en vivo solo para miembros Pro</li>
+          </ul>
+          <a class="btn btn--primary btn--pill plan-card__cta" data-plan-cta href="#planes" data-plan-field="ctaLabel">Elegir Pro</a>
+        </article>
+        <article class="plan-card plan-card--vip" data-plan="vip" aria-labelledby="plan-vip-name">
+          <span class="hud hud--tl" aria-hidden="true"></span><span class="hud hud--tr" aria-hidden="true"></span>
+          <header class="plan-card__head">
+            <h3 id="plan-vip-name" class="plan-card__name" data-plan-field="name">VIP</h3>
+            <p class="plan-card__audience">Para quien busca revisión personalizada de sus análisis.</p>
+            <p class="plan-card__price"><span class="price__amount" data-plan-field="amount">100</span> <span class="price__unit" data-plan-field="unit">USD / mes</span></p>
+            <p class="plan-card__price-annual" data-plan-annual hidden><span data-plan-field="annual"></span> USD / año</p>
+          </header>
+          <ul class="plan-card__list">
+            <li class="plan-card__inherit">Todo lo de Pro, más:</li>
+            <li>Sesión 1 a 1 al mes, con límite: <span class="plan-card__limit"><span data-plan-limit="oneToOnePerMonth">1</span> por mes, revisión de tus análisis</span></li>
+            <li>Acceso anticipado a nuevas funciones del bot</li>
+            <li>Soporte prioritario</li>
+          </ul>
+          <a class="btn btn--ghost btn--pill plan-card__cta" data-plan-cta href="#planes" data-plan-field="ctaLabel">Elegir VIP</a>
+        </article>
+      </div>
+      <p class="plans-status" data-plan-status role="status" aria-live="polite" hidden>El pago de los planes de suscripción aún no está disponible.</p>
+      <p class="plans-notice">Precios en USD, facturación mensual. Contenido educativo: no constituye asesoría de inversión ni garantiza resultados. <a href="legal.html#reembolsos" data-refund-url>Política de reembolso</a>.</p>
+    </section>
+
+    <section class="sec sec--graphite plans-compare-sec" aria-labelledby="compare-title" data-reveal>
+      <p class="sec__label">Comparativa</p>
+      <h2 id="compare-title" class="sec__title">Qué incluye cada plan.</h2>
+      <div class="plans-compare-wrap">
+        <table class="plans-compare">
+          <caption class="sr-only">Comparativa de características entre los planes Básico, Pro y VIP</caption>
+          <thead><tr><th scope="col"><span class="sr-only">Característica</span></th><th scope="col" data-plan-field="name" data-plan-ref="basic">Básico</th><th scope="col" data-plan-field="name" data-plan-ref="pro">Pro</th><th scope="col" data-plan-field="name" data-plan-ref="vip">VIP</th></tr></thead>
+          <tbody>
+          <tr><th scope="row">Comunidad</th><td><span aria-hidden="true">✓</span><span class="sr-only">Incluido</span></td><td><span aria-hidden="true">✓</span><span class="sr-only">Incluido</span></td><td><span aria-hidden="true">✓</span><span class="sr-only">Incluido</span></td></tr>
+          <tr><th scope="row">Clases en vivo grupales (las del Básico no se graban)</th><td><span aria-hidden="true">✓</span><span class="sr-only">Incluido</span></td><td><span aria-hidden="true">✓</span><span class="sr-only">Incluido</span></td><td><span aria-hidden="true">✓</span><span class="sr-only">Incluido</span></td></tr>
+          <tr><th scope="row">Material grabado: portal de formación por pilares</th><td class="is-off"><span aria-hidden="true">—</span><span class="sr-only">No incluido</span></td><td><span aria-hidden="true">✓</span><span class="sr-only">Incluido</span></td><td><span aria-hidden="true">✓</span><span class="sr-only">Incluido</span></td></tr>
+          <tr><th scope="row">Bot asistente (checklist de la estrategia)</th><td class="is-off"><span aria-hidden="true">—</span><span class="sr-only">No incluido</span></td><td><span aria-hidden="true">✓</span><span class="sr-only">Incluido</span></td><td><span aria-hidden="true">✓</span><span class="sr-only">Incluido</span></td></tr>
+          <tr><th scope="row">Canal privado de preguntas con respuesta</th><td class="is-off"><span aria-hidden="true">—</span><span class="sr-only">No incluido</span></td><td><span aria-hidden="true">✓</span><span class="sr-only">Incluido</span></td><td><span aria-hidden="true">✓</span><span class="sr-only">Incluido</span></td></tr>
+          <tr><th scope="row">Sesiones grupales de análisis en vivo</th><td class="is-off"><span aria-hidden="true">—</span><span class="sr-only">No incluido</span></td><td><span aria-hidden="true">✓</span><span class="sr-only">Incluido</span></td><td><span aria-hidden="true">✓</span><span class="sr-only">Incluido</span></td></tr>
+          <tr><th scope="row">Sesión 1 a 1 al mes, con límite</th><td class="is-off"><span aria-hidden="true">—</span><span class="sr-only">No incluido</span></td><td class="is-off"><span aria-hidden="true">—</span><span class="sr-only">No incluido</span></td><td><span aria-hidden="true">✓</span><span class="sr-only">Incluido</span></td></tr>
+          <tr><th scope="row">Acceso anticipado a nuevas funciones del bot</th><td class="is-off"><span aria-hidden="true">—</span><span class="sr-only">No incluido</span></td><td class="is-off"><span aria-hidden="true">—</span><span class="sr-only">No incluido</span></td><td><span aria-hidden="true">✓</span><span class="sr-only">Incluido</span></td></tr>
+          <tr><th scope="row">Soporte prioritario</th><td class="is-off"><span aria-hidden="true">—</span><span class="sr-only">No incluido</span></td><td class="is-off"><span aria-hidden="true">—</span><span class="sr-only">No incluido</span></td><td><span aria-hidden="true">✓</span><span class="sr-only">Incluido</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="sec__note">Las clases en vivo del plan Básico no incluyen grabación. La sesión 1 a 1 del plan VIP tiene un límite mensual. Las condiciones de uso del bot se publicarán antes del lanzamiento.</p>
+    </section>
+  </main>
+  <footer class="site-footer sec--graphite">
+    <div class="site-footer__top">
+      <a class="logo" href="index.html"><span data-brand>Gamma Proyect</span></a>
+      <nav aria-label="Pie">
+        <ul>
+          <li><a href="metodo.html">Método</a></li>
+          <li><a href="bot.html">Bot asistente</a></li>
+          <li><a href="planes.html">Planes</a></li>
+          <li><a href="afiliados.html">Afiliados</a></li>
+          <li><a href="recursos.html">Recursos</a></li>
+          <li><a href="legal.html">Legal y riesgo</a></li>
+          <li><a href="legal.html#terminos">Términos</a></li>
+          <li><a href="legal.html#privacidad">Privacidad</a></li>
+          <li><a href="faq.html">FAQ y contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+    <address class="company-data">
+      <span><strong>Razón social:</strong> <mark class="todo">por definir</mark></span>
+      <span><strong>RUC:</strong> <mark class="todo">por definir</mark></span>
+      <span><strong>Soporte:</strong> <mark class="todo">correo y horario por definir</mark></span>
+    </address>
+    <aside class="risk-banner" aria-label="Aviso de riesgo">
+      <strong>Aviso de riesgo.</strong> Operar en mercados financieros conlleva un alto riesgo y puede resultar en la pérdida de todo el capital. Nada de lo publicado en este sitio es seguro ni constituye consejo de inversión o recomendación personalizada. El contenido es únicamente educativo. Los resultados pasados no anticipan resultados futuros.
+    </aside>
+    <p class="site-footer__legal">&copy; <span data-year>2026</span> <span data-brand>Gamma Proyect</span>. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>

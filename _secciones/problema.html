@@ -1,0 +1,44 @@
+<!--
+  SECCIÓN GUARDADA: "El problema" (curva descendente + nodos ERROR 01-03 + cambio de dirección).
+  Retirada de index.html el 2026-12-18 por decisión de Paul; pensada para una subpágina futura.
+  Para reinsertarla: pegar el bloque <section> donde corresponda y renumerar los .sec__label.
+  Depende de: style.css (.problem, .problem-curve*, .problem-node*; PG-C14) y script.js (initProblemCurve: .problem-curve, [data-draw], [data-node]).
+  Contiene: 1 <h2> (no hay H1 en esta sección).
+-->
+    <!-- 3. EL PROBLEMA -->
+    <section class="sec sec--graphite problem" id="problema" aria-labelledby="problema-title" data-reveal>
+      <p class="sec__label">/ 01 · El problema</p>
+      <h2 id="problema-title" class="sec__title">La mayoría pierde por operar sin una lógica.</h2>
+      <div class="problem-curve">
+        <svg class="problem-curve__svg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+          <path class="problem-curve__path" data-draw d="M4 2 L30 16 L22 24 L52 42 L44 50 L70 68 L64 74"/>
+          <path class="problem-curve__turn" data-draw d="M64 74 L74 86 L96 60"/>
+        </svg>
+        <ol class="problem-curve__list">
+          <li class="problem-node" data-node>
+            <span class="problem-node__dot" aria-hidden="true"></span>
+            <span class="problem-node__tag">ERROR 01</span>
+            <h3>01 · Sin lógica propia</h3>
+            <p>Entrada por impulso, sin saber qué invalida la idea.</p>
+          </li>
+          <li class="problem-node" data-node>
+            <span class="problem-node__dot" aria-hidden="true"></span>
+            <span class="problem-node__tag">ERROR 02</span>
+            <h3>02 · Copiando señales</h3>
+            <p>Ejecutar lo que otro dijo sin entender el escenario.</p>
+          </li>
+          <li class="problem-node" data-node>
+            <span class="problem-node__dot" aria-hidden="true"></span>
+            <span class="problem-node__tag">ERROR 03</span>
+            <h3>03 · Apuestas a 1 minuto</h3>
+            <p>Un plazo tan corto se parece más a un azar que a un análisis.</p>
+          </li>
+          <li class="problem-node problem-node--turn" data-node>
+            <span class="problem-node__dot" aria-hidden="true"></span>
+            <span class="problem-node__tag">CAMBIO DE DIRECCIÓN</span>
+            <h3>Aquí cambia el enfoque</h3>
+            <p>Primero se entiende el porqué de cada decisión, y solo después se practica.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
