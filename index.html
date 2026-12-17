@@ -9,9 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap">
-  <link rel="preload" as="image" href="assets/hero/hero-movil.webp" media="(max-width: 767px)" fetchpriority="high">
-  <link rel="preload" as="image" href="assets/hero/1.webp" media="(min-width: 768px)" fetchpriority="high">
-  <link rel="stylesheet" href="style.css?v=20261219b">
+  <link rel="stylesheet" href="style.css?v=20261219c">
   <script src="plans-config.js?v=20261219a"></script>
   <script src="script.js?v=20261219a" defer></script>
 </head>
@@ -39,13 +37,7 @@
   <main id="contenido">
 
     <!-- 1. HERO · FONDO DE PANELES DE LUZ (la vela monolito queda aparcada, sin integrar) -->
-    <section class="hero hero--monolith" id="inicio" aria-labelledby="hero-title" data-hero data-hero-object="pending" data-hero-photo>
-      <div class="hero__bg" aria-hidden="true">
-        <picture>
-          <source media="(min-width: 768px)" srcset="assets/hero/1.webp" width="1344" height="756">
-          <img class="hero__photo" src="assets/hero/hero-movil.webp" width="756" height="1344" alt="" fetchpriority="high" decoding="async">
-        </picture>
-      </div>
+    <section class="hero hero--monolith" id="inicio" aria-labelledby="hero-title" data-hero data-hero-object="pending">
       <div class="hero__glow" aria-hidden="true"></div>
       <div class="hero__panels" aria-hidden="true">
         <div class="hero__panel hero__panel--l">
@@ -72,23 +64,6 @@
           </svg>
           <span class="hero__panel-flare"></span>
         </div>
-      </div>
-      <div class="hero__scene" aria-hidden="true">
-        <svg class="hero__floor" viewBox="0 0 100 100" preserveAspectRatio="xMidYMax slice" focusable="false"><g class="hero__floor-lines"><path d="M50 55 L-30 100"/><path d="M50 55 L-5 100"/><path d="M50 55 L15 100"/><path d="M50 55 L32 100"/><path d="M50 55 L44 100"/><path d="M50 55 L56 100"/><path d="M50 55 L68 100"/><path d="M50 55 L85 100"/><path d="M50 55 L105 100"/><path d="M50 55 L130 100"/><path d="M0 60 H100"/><path d="M0 68 H100"/><path d="M0 79 H100"/><path d="M0 94 H100"/></g></svg>
-        <svg class="hero__candles-depth" viewBox="0 0 100 100" preserveAspectRatio="xMidYMax slice" focusable="false">
-          <g class="hero__layer hero__layer--far" data-depth="1"><rect x="34" y="51" width="1.1" height="3"/><path d="M34.55 49v2M34.55 54v2"/><rect x="38" y="50" width="1.1" height="4"/><path d="M38.55 48v2M38.55 54v2"/><rect x="42" y="52" width="1.1" height="2.5"/><path d="M42.55 50v2M42.55 54.5v2"/><rect x="46" y="49" width="1.1" height="4.5"/><path d="M46.55 47v2M46.55 53.5v2"/><rect x="54" y="50" width="1.1" height="3.5"/><path d="M54.55 48v2M54.55 53.5v2"/><rect x="58" y="51" width="1.1" height="3"/><path d="M58.55 49v2M58.55 54v2"/><rect x="62" y="49.5" width="1.1" height="4"/><path d="M62.55 47.5v2M62.55 53.5v2"/><rect x="66" y="52" width="1.1" height="2.5"/><path d="M66.55 50v2M66.55 54.5v2"/></g>
-          <g class="hero__layer hero__layer--mid" data-depth="2"><rect x="22" y="58" width="1.8" height="6"/><path d="M22.9 55v3M22.9 64v3"/><rect x="29" y="56" width="1.8" height="8"/><path d="M29.9 53v3M29.9 64v3"/><rect x="71" y="57" width="1.8" height="7"/><path d="M71.9 54v3M71.9 64v3"/><rect x="78" y="59" width="1.8" height="5"/><path d="M78.9 56v3M78.9 64v3"/><rect x="84" y="55" width="1.8" height="9"/><path d="M84.9 52v3M84.9 64v3"/></g>
-          <g class="hero__layer hero__layer--near" data-depth="3"><rect x="8" y="72" width="3" height="12"/><path d="M9.5 67v5M9.5 84v5"/><rect x="16" y="68" width="3" height="16"/><path d="M17.5 63v5M17.5 84v5"/><rect x="82" y="70" width="3" height="14"/><path d="M83.5 65v5M83.5 84v5"/><rect x="90" y="74" width="3" height="10"/><path d="M91.5 69v5M91.5 84v5"/></g>
-        </svg>
-      </div>
-      <div class="hero__hud" aria-hidden="true">
-        <span class="hero__ticks hero__ticks--l"></span><span class="hero__ticks hero__ticks--r"></span>
-        <span class="hero__readout hero__readout--tl">ESTRUCTURA</span>
-        <span class="hero__readout hero__readout--tr">NIVELES</span>
-        <span class="hero__scan"></span>
-      </div>
-      <div class="hero__ghost" aria-hidden="true">
-        <svg viewBox="0 0 120 60" preserveAspectRatio="xMidYMax slice" focusable="false"><g><rect x="8" y="24" width="6" height="22"/><path d="M11 16v8M11 46v6"/><rect x="26" y="30" width="6" height="14"/><path d="M29 22v8M29 44v7"/><rect x="44" y="18" width="6" height="26"/><path d="M47 10v8M47 44v8"/><rect x="62" y="26" width="6" height="18"/><path d="M65 18v8M65 44v6"/><rect x="80" y="14" width="6" height="30"/><path d="M83 6v8M83 44v8"/><rect x="98" y="22" width="6" height="20"/><path d="M101 14v8M101 42v7"/></g></svg>
       </div>
       <figure class="hero__monolith" data-stagger-item>
         <picture>
