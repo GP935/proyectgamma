@@ -9,30 +9,53 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap">
-  <link rel="stylesheet" href="style.css?v=20261219c">
+  <link rel="stylesheet" href="style.css?v=20261222l">
   <script src="plans-config.js?v=20261219a"></script>
-  <script src="script.js?v=20261219a" defer></script>
+  <script src="script.js?v=20261222d" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
   <header class="site-header" data-header="solid">
     <a class="logo" data-header-brand href="index.html" aria-label="Inicio"><span data-brand>Gamma Proyect</span></a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
-      <span class="nav-toggle__label">Menú</span>
+    <a class="btn btn--outline-neon btn--pill site-header__cta" href="index.html#clase-muestra">Clase de muestra</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menú" data-nav-toggle>
+      <span class="nav-toggle__label" data-nav-label>Menú</span>
     </button>
-    <nav id="site-nav" class="site-nav" aria-label="Principal">
-      <ul>
-        <li><a href="metodo.html">Método</a></li>
-        <li><a href="bot.html">Bot asistente</a></li>
-        <li><a href="planes.html" aria-current="page">Planes</a></li>
-        <li><a href="afiliados.html">Afiliados</a></li>
-        <li><a href="recursos.html">Recursos</a></li>
-        <li><a href="faq.html">FAQ</a></li>
-      </ul>
-      <a class="btn btn--outline-neon btn--pill" href="index.html#clase-muestra">Clase de muestra</a>
-    </nav>
   </header>
+    <nav id="site-nav" class="site-nav nav-panel" aria-label="Principal" data-nav-panel>
+      <div class="nav-panel__bg" aria-hidden="true"></div>
+      <div class="nav-panel__sheet nav-panel__sheet--l" aria-hidden="true"></div>
+      <div class="nav-panel__sheet nav-panel__sheet--r" aria-hidden="true"></div>
+      <span class="nav-panel__seam" aria-hidden="true"></span>
+      <div class="nav-panel__halo" aria-hidden="true"></div>
+      <div class="nav-panel__content">
+        <div class="nav-group">
+          <p class="nav-group__title" id="nav-g-aprender" data-nav-field="group-1">Aprender</p>
+          <ul aria-labelledby="nav-g-aprender">
+            <li><a href="metodo.html" data-nav-section="metodo">Método</a></li>
+            <li><a href="bot.html">Bot asistente</a></li>
+            <li><a href="recursos.html">Recursos</a></li>
+          </ul>
+        </div>
+        <div class="nav-group">
+          <p class="nav-group__title" id="nav-g-academia" data-nav-field="group-2">Academia</p>
+          <ul aria-labelledby="nav-g-academia">
+            <li><a href="planes.html" data-nav-section="planes" aria-current="page">Planes</a></li>
+            <li><a href="afiliados.html" data-nav-section="afiliados">Afiliados</a></li>
+          </ul>
+        </div>
+        <div class="nav-group">
+          <p class="nav-group__title" id="nav-g-ayuda" data-nav-field="group-3">Ayuda</p>
+          <ul aria-labelledby="nav-g-ayuda">
+            <li><a href="faq.html" data-nav-section="faq">FAQ</a></li>
+          </ul>
+        </div>
+        <a class="btn btn--outline-neon btn--pill nav-panel__cta" href="index.html#clase-muestra">Clase de muestra</a>
+      </div>
+      <p class="nav-panel__foot">El trading conlleva riesgo. Contenido educativo, no es consejo de inversión.</p>
+    </nav>
+    <div class="nav-scrim" data-nav-scrim hidden aria-hidden="true"></div>
 
   <main id="contenido">
     <section class="sec sec--graphite plans plans--page" id="planes" aria-labelledby="planes-title">

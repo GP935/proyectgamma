@@ -9,35 +9,59 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap">
-  <link rel="stylesheet" href="style.css?v=20261219c">
+  <link rel="stylesheet" href="style.css?v=20261222l">
   <script src="plans-config.js?v=20261219a"></script>
-  <script src="script.js?v=20261219a" defer></script>
+  <script src="script.js?v=20261222d" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
   <header class="site-header" data-header="overlay">
     <a class="logo" data-header-brand href="index.html" aria-label="Inicio"><span data-brand>Gamma Proyect</span></a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
-      <span class="nav-toggle__label">Menú</span>
+    <a class="btn btn--outline-neon btn--pill site-header__cta" href="#clase-muestra">Clase de muestra</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menú" data-nav-toggle>
+      <span class="nav-toggle__label" data-nav-label>Menú</span>
     </button>
-    <nav id="site-nav" class="site-nav" aria-label="Principal">
-      <ul>
-        <li><a href="metodo.html">Método</a></li>
-        <li><a href="bot.html">Bot asistente</a></li>
-        <li><a href="planes.html">Planes</a></li>
-        <li><a href="afiliados.html">Afiliados</a></li>
-        <li><a href="recursos.html">Recursos</a></li>
-        <li><a href="faq.html">FAQ</a></li>
-      </ul>
-      <a class="btn btn--outline-neon btn--pill" href="#clase-muestra">Clase de muestra</a>
-    </nav>
   </header>
+    <nav id="site-nav" class="site-nav nav-panel" aria-label="Principal" data-nav-panel>
+      <div class="nav-panel__bg" aria-hidden="true"></div>
+      <div class="nav-panel__sheet nav-panel__sheet--l" aria-hidden="true"></div>
+      <div class="nav-panel__sheet nav-panel__sheet--r" aria-hidden="true"></div>
+      <span class="nav-panel__seam" aria-hidden="true"></span>
+      <div class="nav-panel__halo" aria-hidden="true"></div>
+      <div class="nav-panel__content">
+        <div class="nav-group">
+          <p class="nav-group__title" id="nav-g-aprender" data-nav-field="group-1">Aprender</p>
+          <ul aria-labelledby="nav-g-aprender">
+            <li><a href="metodo.html" data-nav-section="metodo">Método</a></li>
+            <li><a href="bot.html">Bot asistente</a></li>
+            <li><a href="recursos.html">Recursos</a></li>
+          </ul>
+        </div>
+        <div class="nav-group">
+          <p class="nav-group__title" id="nav-g-academia" data-nav-field="group-2">Academia</p>
+          <ul aria-labelledby="nav-g-academia">
+            <li><a href="planes.html" data-nav-section="planes">Planes</a></li>
+            <li><a href="afiliados.html" data-nav-section="afiliados">Afiliados</a></li>
+          </ul>
+        </div>
+        <div class="nav-group">
+          <p class="nav-group__title" id="nav-g-ayuda" data-nav-field="group-3">Ayuda</p>
+          <ul aria-labelledby="nav-g-ayuda">
+            <li><a href="faq.html" data-nav-section="faq">FAQ</a></li>
+          </ul>
+        </div>
+        <a class="btn btn--outline-neon btn--pill nav-panel__cta" href="index.html#clase-muestra">Clase de muestra</a>
+      </div>
+      <p class="nav-panel__foot">El trading conlleva riesgo. Contenido educativo, no es consejo de inversión.</p>
+    </nav>
+    <div class="nav-scrim" data-nav-scrim hidden aria-hidden="true"></div>
 
   <main id="contenido">
 
     <!-- 1. HERO · FONDO DE PANELES DE LUZ (la vela monolito queda aparcada, sin integrar) -->
     <section class="hero hero--monolith" id="inicio" aria-labelledby="hero-title" data-hero data-hero-object="pending">
+      <div class="hero__bg" aria-hidden="true"><img src="assets/hero/1.webp?v=20261222a" width="1280" height="720" alt="" fetchpriority="high" decoding="async"></div>
       <div class="hero__glow" aria-hidden="true"></div>
       <div class="hero__panels" aria-hidden="true">
         <div class="hero__panel hero__panel--l">
@@ -165,16 +189,29 @@
 
     <!-- 5b. ECOSISTEMA -->
     <section class="sec sec--graphite ecosystem eco-sync" id="ecosistema" aria-labelledby="eco-title" data-reveal>
-      <p class="sec__label">/ 02 · Ecosistema</p>
-      <h2 id="eco-title" class="sec__title">Todo el sistema en un solo lugar.</h2>
-      <p class="sec__note">Vista previa de la plataforma con datos de ejemplo.</p>
+      <div class="eco-scrolly" data-eco-scrolly>
+        <p class="sec__label">/ 02 · Ecosistema</p>
+        <h2 id="eco-title" class="sec__title">Todo el sistema en un solo lugar.</h2>
+        <p class="sec__note">Vista previa de la plataforma con datos de ejemplo.</p>
+        <div class="eco-scrolly__stage">
+          <div class="eco-scrolly__halos" aria-hidden="true"><span class="eco-halo eco-halo--a"></span><span class="eco-halo eco-halo--b"></span></div>
+          <div class="eco-scrolly__hud">
+            <p class="eco-scrolly__count" aria-hidden="true"><span data-eco-current>01</span> / <span data-eco-total>04</span></p>
+            <ol class="eco-scrolly__segs" data-eco-segs aria-hidden="true"></ol>
+            <a class="eco-scrolly__skip" href="#planes" aria-label="Saltar la secuencia del ecosistema e ir a Planes">Saltar</a>
+          </div>
       <div class="eco-sync__layout">
         <ol class="eco-sync__list">
           <li class="eco-step" data-eco-step>
+            <header class="eco-step__text">
+              <p class="eco-step__before"><s data-eco-field="before"><mark class="todo">lo habitual por definir</mark></s></p>
+              <h3 class="eco-step__headline" data-eco-field="headline"><mark class="todo">titular por definir</mark></h3>
+              <p class="eco-step__sub" data-eco-field="sub"><mark class="todo">subfrase por definir</mark></p>
+            </header>
             <article data-eco-view class="eco-view eco-window" role="group" aria-label="Vista previa: Portal de formación">
               <span class="hud hud--tl" aria-hidden="true"></span><span class="hud hud--tr" aria-hidden="true"></span><span class="hud hud--bl" aria-hidden="true"></span><span class="hud hud--br" aria-hidden="true"></span>
               <header class="eco-window__bar">
-                <h3 class="eco-window__title">Portal de formación</h3>
+                <p class="eco-window__title">Portal de formación</p>
                 <span class="badge badge--preview">Vista previa</span>
               </header>
               <div class="eco-window__body">
@@ -188,10 +225,15 @@
             </article>
           </li>
           <li class="eco-step" data-eco-step>
+            <header class="eco-step__text">
+              <p class="eco-step__before"><s data-eco-field="before"><mark class="todo">lo habitual por definir</mark></s></p>
+              <h3 class="eco-step__headline" data-eco-field="headline"><mark class="todo">titular por definir</mark></h3>
+              <p class="eco-step__sub" data-eco-field="sub"><mark class="todo">subfrase por definir</mark></p>
+            </header>
             <article data-eco-view class="eco-view eco-window" role="group" aria-label="Vista previa: Clases en vivo">
               <span class="hud hud--tl" aria-hidden="true"></span><span class="hud hud--tr" aria-hidden="true"></span><span class="hud hud--bl" aria-hidden="true"></span><span class="hud hud--br" aria-hidden="true"></span>
               <header class="eco-window__bar">
-                <h3 class="eco-window__title">Clases en vivo</h3>
+                <p class="eco-window__title">Clases en vivo</p>
                 <span class="badge badge--preview">Vista previa</span>
               </header>
               <div class="eco-window__body">
@@ -205,10 +247,15 @@
             </article>
           </li>
           <li class="eco-step" data-eco-step>
+            <header class="eco-step__text">
+              <p class="eco-step__before"><s data-eco-field="before"><mark class="todo">lo habitual por definir</mark></s></p>
+              <h3 class="eco-step__headline" data-eco-field="headline"><mark class="todo">titular por definir</mark></h3>
+              <p class="eco-step__sub" data-eco-field="sub"><mark class="todo">subfrase por definir</mark></p>
+            </header>
             <article data-eco-view class="eco-view eco-window eco-window--featured" role="group" aria-label="Vista previa: Bot asistente">
               <span class="hud hud--tl" aria-hidden="true"></span><span class="hud hud--tr" aria-hidden="true"></span><span class="hud hud--bl" aria-hidden="true"></span><span class="hud hud--br" aria-hidden="true"></span>
               <header class="eco-window__bar">
-                <h3 class="eco-window__title">Bot asistente</h3>
+                <p class="eco-window__title">Bot asistente</p>
                 <span class="badge badge--preview">Vista previa</span>
               </header>
               <div class="eco-window__body">
@@ -219,15 +266,20 @@
                   <li data-state="pending">Punto de invalidación marcado</li>
                 </ul>
                 <p class="eco-score">7 de 10 condiciones cumplidas</p>
-                <a class="btn btn--primary" href="#bot">Ver el bot</a>
+                <a class="btn btn--primary" href="bot.html">Ver el bot</a>
               </div>
             </article>
           </li>
           <li class="eco-step" data-eco-step>
+            <header class="eco-step__text">
+              <p class="eco-step__before"><s data-eco-field="before"><mark class="todo">lo habitual por definir</mark></s></p>
+              <h3 class="eco-step__headline" data-eco-field="headline"><mark class="todo">titular por definir</mark></h3>
+              <p class="eco-step__sub" data-eco-field="sub"><mark class="todo">subfrase por definir</mark></p>
+            </header>
             <article data-eco-view class="eco-view eco-window" role="group" aria-label="Vista previa: Coaching">
               <span class="hud hud--tl" aria-hidden="true"></span><span class="hud hud--tr" aria-hidden="true"></span><span class="hud hud--bl" aria-hidden="true"></span><span class="hud hud--br" aria-hidden="true"></span>
               <header class="eco-window__bar">
-                <h3 class="eco-window__title">Coaching</h3>
+                <p class="eco-window__title">Coaching</p>
                 <span class="badge badge--preview">Vista previa</span>
               </header>
               <div class="eco-window__body">
@@ -241,6 +293,8 @@
           </li>
         </ol>
       </div>
+        </div>
+      </div>
       <ul class="solidity-strip" aria-label="Compromisos del servicio" hidden>
         <li>Clases en vivo semanales</li>
         <li>Soporte por WhatsApp en horario definido</li>
@@ -248,41 +302,62 @@
       </ul>
     </section>
 
-    <!-- 6. EL BOT ASISTENTE -->
-    <section class="sec sec--bone" id="bot" aria-labelledby="bot-title" data-reveal>
-      <p class="sec__label">/ 03 · Bot asistente</p>
-      <h2 id="bot-title" class="sec__title">Un checklist de tu estrategia, no una predicción.</h2>
-      <p class="sec__lede">El bot revisa si se cumplen las condiciones de la estrategia y te lo muestra de forma ordenada. La decisión sigue siendo tuya.</p>
-      <div class="bot-terminal" data-bot>
-        <div class="bot-terminal__head">
-          <span class="badge badge--demo">Demo · datos de ejemplo</span>
-          <span class="badge badge--premium">Solo en plan Premium</span>
-        </div>
-        <ul class="bot-terminal__list" aria-label="Condiciones de la estrategia">
-          <li class="bot-cond" data-state="ok">Tendencia del marco mayor definida</li>
-          <li class="bot-cond" data-state="ok">Precio en un nivel relevante</li>
-          <li class="bot-cond" data-state="ok">Cambio de estructura confirmado</li>
-          <li class="bot-cond" data-state="ok">Retesteo del nivel</li>
-          <li class="bot-cond" data-state="ok">Confluencia con un segundo nivel</li>
-          <li class="bot-cond" data-state="ok">Vela de confirmación</li>
-          <li class="bot-cond" data-state="ok">Sesión con liquidez adecuada</li>
-          <li class="bot-cond" data-state="pending">Relación riesgo/beneficio definida</li>
-          <li class="bot-cond" data-state="pending">Sin noticia de alto impacto próxima</li>
-          <li class="bot-cond" data-state="pending">Punto de invalidación marcado</li>
+    <!-- 3. MERCADOS (galería) -->
+    <section class="sec sec--bone" id="bot" aria-labelledby="mercados-title" data-reveal>
+      <div class="markets-gallery" data-gallery>
+        <h2 class="markets-gallery__title" id="mercados-title">Aprenderás a analizar gráficos en:</h2>
+        <div class="markets-gallery__track" tabindex="0" role="region" aria-roledescription="carrusel" aria-labelledby="mercados-title">
+        <ul class="markets-gallery__list">
+          <li class="market-slide" id="mercado-forex" data-market="forex" role="group" aria-roledescription="diapositiva" aria-label="1 de 3">
+            <div class="market-slide__media">
+              <figure class="phone"><div class="phone__screen">
+                <img class="phone__shot" src="assets/assets-para-svg/1.webp" alt="Gráfico de velas del par EUR/USD con escala de precio" width="640" height="1546" loading="lazy" decoding="async">
+              </div></figure>
+            </div>
+            <div class="market-slide__body">
+              <p class="market-slide__kicker">Forex y materias primas</p>
+              <h4 class="market-slide__title">Pares de divisas y oro</h4>
+              <p class="market-slide__text"><mark class="todo">texto por definir</mark></p>
+              <ul class="market-slide__chips" aria-label="Instrumentos de ejemplo"><li>EUR/USD</li><li>GBP/USD</li><li>USD/JPY</li><li>XAU/USD</li></ul>
+            </div>
+          </li>
+          <li class="market-slide" id="mercado-sinteticos" data-market="sinteticos" role="group" aria-roledescription="diapositiva" aria-label="2 de 3">
+            <div class="market-slide__media">
+              <figure class="phone"><div class="phone__screen">
+                <img class="phone__shot" src="assets/assets-para-svg/3.webp" alt="Gráfico de velas de un mercado sintético con escala de precio" width="736" height="1397" loading="lazy" decoding="async">
+              </div></figure>
+            </div>
+            <div class="market-slide__body">
+              <p class="market-slide__kicker">Sintéticos</p>
+              <h4 class="market-slide__title">Mercados sintéticos (OTC)</h4>
+              <p class="market-slide__text"><mark class="todo">texto por definir</mark></p>
+              <p class="market-slide__note">En los mercados sintéticos (OTC) el precio lo genera el bróker y se comporta distinto de un mercado abierto.</p>
+              <ul class="market-slide__chips" aria-label="Instrumentos de ejemplo"><li><mark class="todo">por definir</mark></li></ul>
+            </div>
+          </li>
+          <li class="market-slide" id="mercado-crypto" data-market="crypto" role="group" aria-roledescription="diapositiva" aria-label="3 de 3">
+            <div class="market-slide__media">
+              <figure class="phone"><div class="phone__screen">
+                <img class="phone__shot" src="assets/assets-para-svg/2.webp" alt="Gráfico de velas de una criptomoneda con escala de precio" width="640" height="1543" loading="lazy" decoding="async">
+              </div></figure>
+            </div>
+            <div class="market-slide__body">
+              <p class="market-slide__kicker">Cripto</p>
+              <h4 class="market-slide__title">Criptomonedas</h4>
+              <p class="market-slide__text"><mark class="todo">texto por definir</mark></p>
+              <ul class="market-slide__chips" aria-label="Instrumentos de ejemplo"><li>BTC/USD</li><li>ETH/USD</li><li>SOL/USD</li><li>XRP/USD</li></ul>
+            </div>
+          </li>
         </ul>
-        <div class="bot-bar" role="progressbar" aria-valuemin="0" aria-valuemax="10" aria-valuenow="7" aria-label="Condiciones cumplidas">
-          <div class="bot-bar__fill" data-bot-fill style="width:70%"></div>
         </div>
-        <p class="bot-score" data-bot-score aria-live="polite">7 de 10 condiciones cumplidas</p>
-        <button class="btn btn--glass" type="button" data-bot-reset>Reiniciar demo</button>
+        <p class="markets-gallery__hint" aria-hidden="true">Desliza para ver más mercados</p>
+        <p class="markets__disclaimer">Contenido educativo. No constituye consejo de inversión. Operar implica riesgo de pérdida.</p>
       </div>
-      <p class="sec__note">Interfaz ilustrativa. No indica probabilidad de acierto ni constituye una recomendación.</p>
-      <a class="btn btn--ghost" href="bot.html">Conocer el bot</a>
     </section>
 
     <!-- 7. PLANES -->
     <section class="sec sec--graphite plans" id="planes" aria-labelledby="planes-title" data-reveal>
-      <p class="sec__label">/ 04 · Planes</p>
+      <p class="sec__label">/ 03 · Planes</p>
       <h2 id="planes-title" class="sec__title">Elige cómo quieres aprender.</h2>
       <p class="sec__lede">Empieza gratis y pasa a un plan de pago cuando quieras más acompañamiento.</p>
       <div class="billing-toggle" data-billing-toggle role="group" aria-label="Periodo de facturación" hidden>
@@ -347,7 +422,7 @@
 
     <!-- 8. LO QUE DICEN LOS ALUMNOS -->
     <section class="sec sec--bone" id="alumnos" aria-labelledby="alumnos-title" data-reveal>
-      <p class="sec__label">/ 05 · Alumnos</p>
+      <p class="sec__label">/ 04 · Alumnos</p>
       <h2 id="alumnos-title" class="sec__title">Lo que dicen los alumnos.</h2>
       <figure class="testimonial-feature" data-review>
         <div class="testimonial-feature__media">
@@ -365,7 +440,7 @@
 
     <!-- 9. CLASE DE MUESTRA GRATUITA -->
     <section class="sec sec--bone sample-class" id="clase-muestra" aria-labelledby="muestra-title" data-reveal>
-      <p class="sec__label">/ 06 · Clase de muestra</p>
+      <p class="sec__label">/ 05 · Clase de muestra</p>
       <h2 id="muestra-title" class="sec__title">Mira una clase real, gratis.</h2>
       <div class="sample-class__grid">
         <figure class="sample-class__video" aria-label="Espacio reservado para la clase de muestra">
@@ -399,7 +474,7 @@
 
     <!-- 10. AFILIADOS -->
     <section class="sec sec--graphite sec--short" id="afiliados" aria-labelledby="afiliados-title" data-reveal>
-      <p class="sec__label">/ 07 · Afiliados</p>
+      <p class="sec__label">/ 06 · Afiliados</p>
       <h2 id="afiliados-title" class="sec__title">Recomienda la academia y recibe una comisión.</h2>
       <p class="sec__lede">Programa de un solo nivel: comisión por cada suscripción pagada que traigas. No se paga por reclutar a otros afiliados.</p>
       <a class="btn btn--ghost" href="afiliados.html">Ver el programa</a>
@@ -407,7 +482,7 @@
 
     <!-- 11. FAQ -->
     <section class="sec sec--bone" id="faq" aria-labelledby="faq-title" data-reveal>
-      <p class="sec__label">/ 08 · Preguntas frecuentes</p>
+      <p class="sec__label">/ 07 · Preguntas frecuentes</p>
       <h2 id="faq-title" class="sec__title">Preguntas frecuentes.</h2>
       <div class="faq">
         <div class="faq__item">

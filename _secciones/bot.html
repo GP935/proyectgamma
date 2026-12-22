@@ -1,0 +1,37 @@
+<!--
+  SECCIÓN GUARDADA: "Bot asistente" (checklist de la estrategia, terminal demo 7/10).
+  Retirada de index.html el 2026-12-22 por decisión de Paul: #bot pasa a ser la galería de mercados.
+  Para reinsertarla: pegar dentro de una <section class="sec sec--bone"> y renumerar los .sec__label.
+  Depende de: style.css (.bot-terminal, .bot-cond, .bot-bar, .bot-score; hoy ocultos por CSS bajo #bot) y script.js (initBot: [data-bot], [data-bot-fill], [data-bot-score], [data-bot-reset]).
+  Mantener el aviso: "Interfaz ilustrativa. No indica probabilidad de acierto ni constituye una recomendación."
+-->
+    <section class="sec sec--bone" id="bot" aria-labelledby="bot-title" data-reveal>
+      <p class="sec__label">/ 03 · Bot asistente</p>
+      <h2 id="bot-title" class="sec__title">Un checklist de tu estrategia, no una predicción.</h2>
+      <p class="sec__lede">El bot revisa si se cumplen las condiciones de la estrategia y te lo muestra de forma ordenada. La decisión sigue siendo tuya.</p>
+      <div class="bot-terminal" data-bot>
+        <div class="bot-terminal__head">
+          <span class="badge badge--demo">Demo · datos de ejemplo</span>
+          <span class="badge badge--premium">Solo en plan Premium</span>
+        </div>
+        <ul class="bot-terminal__list" aria-label="Condiciones de la estrategia">
+          <li class="bot-cond" data-state="ok">Tendencia del marco mayor definida</li>
+          <li class="bot-cond" data-state="ok">Precio en un nivel relevante</li>
+          <li class="bot-cond" data-state="ok">Cambio de estructura confirmado</li>
+          <li class="bot-cond" data-state="ok">Retesteo del nivel</li>
+          <li class="bot-cond" data-state="ok">Confluencia con un segundo nivel</li>
+          <li class="bot-cond" data-state="ok">Vela de confirmación</li>
+          <li class="bot-cond" data-state="ok">Sesión con liquidez adecuada</li>
+          <li class="bot-cond" data-state="pending">Relación riesgo/beneficio definida</li>
+          <li class="bot-cond" data-state="pending">Sin noticia de alto impacto próxima</li>
+          <li class="bot-cond" data-state="pending">Punto de invalidación marcado</li>
+        </ul>
+        <div class="bot-bar" role="progressbar" aria-valuemin="0" aria-valuemax="10" aria-valuenow="7" aria-label="Condiciones cumplidas">
+          <div class="bot-bar__fill" data-bot-fill style="width:70%"></div>
+        </div>
+        <p class="bot-score" data-bot-score aria-live="polite">7 de 10 condiciones cumplidas</p>
+        <button class="btn btn--glass" type="button" data-bot-reset>Reiniciar demo</button>
+      </div>
+      <p class="sec__note">Interfaz ilustrativa. No indica probabilidad de acierto ni constituye una recomendación.</p>
+      <a class="btn btn--ghost" href="bot.html">Conocer el bot</a>
+    </section>
