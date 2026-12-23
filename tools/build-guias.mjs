@@ -5,7 +5,7 @@ import { fileURLToPath } from "node:url";
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const SRC = join(ROOT, "guias-fuente");
 const SITE_URL = (process.env.SITE_URL || "").replace(/\/$/, "");
-const V = process.env.CSS_V || "20261223a";
+const V = process.env.CSS_V || "20261223b";
 
 const TAX = {
   categories: [
