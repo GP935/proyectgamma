@@ -174,7 +174,7 @@ function guidePage(g) {
   <script type="application/ld+json">${JSON.stringify({
     "@context": "https://schema.org", "@type": "Article", headline: g.title, description: g.description,
     inLanguage: "es", dateModified: g.updated, datePublished: g.updated,
-    author: { "@type": "Organization", name: "Gamma Proyect" }, publisher: { "@type": "Organization", name: "Gamma Proyect" },
+    author: { "@type": "Organization", name: "Triarc Global Academy" }, publisher: { "@type": "Organization", name: "Triarc Global Academy" },
     isAccessibleForFree: true, ...(url ? { mainEntityOfPage: url } : {})
   })}</script>` : "";
   const robots = free ? "" : `\n  <meta name="robots" content="noindex,follow">`;
@@ -184,7 +184,7 @@ function guidePage(g) {
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>${esc(g.title)} | Recursos | Gamma Proyect</title>
+  <title>${esc(g.title)} | Recursos | Triarc Global Academy</title>
   <meta name="description" content="${esc(g.description)}">${robots}${canon}
   <meta property="og:type" content="article">
   <meta property="og:title" content="${esc(g.title)}">

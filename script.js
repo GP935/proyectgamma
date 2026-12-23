@@ -1,4 +1,4 @@
-/* Proyect Gamma · script.js — sin dependencias.
+/* Triarc Global Academy · script.js — sin dependencias.
    Contrato de clases: web/negocios/proyect-gamma.txt §11 + Revisión 1.
    Sin JS el HTML es legible; este archivo solo añade comportamiento. */
 (function () {

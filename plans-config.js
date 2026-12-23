@@ -1,4 +1,4 @@
-/* Gamma Proyect · configuración de planes (datos, no diseño).
+/* Triarc Global Academy · configuración de planes (datos, no diseño).
    Cambiar aquí nombres, precios, textos de acción y límites; `script.js` los aplica sobre el HTML
    (campos `data-plan-field` / `data-plan-limit`). Las listas de características viven en el HTML.
    Precio anual: dejar `annualEnabled:false` y `annual:""` hasta definirlo. No inventar descuentos. */

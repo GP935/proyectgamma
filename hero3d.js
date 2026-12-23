@@ -1,4 +1,4 @@
-/* Proyect Gamma · hero3d.js — vela monolito en three.js (mejora progresiva).
+/* Triarc Global Academy · hero3d.js — vela monolito en three.js (mejora progresiva).
    Se carga desde script.js solo en escritorio, sin reduced-motion y con WebGL.
    La imagen del hero (assets/hero/vela-*.webp) queda debajo como respaldo.
    Requiere el importmap de index.html ("three" y "three/addons/"). */
