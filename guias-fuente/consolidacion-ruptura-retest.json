@@ -1,0 +1,87 @@
+{
+ "slug": "consolidacion-ruptura-retest",
+ "title": "Consolidación, ruptura y retest: cómo se lee y cuándo no aplica",
+ "type": "guia",
+ "category": "estructura",
+ "level": "avanzado",
+ "access": "pro",
+ "readMin": 11,
+ "updated": "2026-12-23",
+ "recommended": false,
+ "order": 7,
+ "summary": "Qué se observa en una pausa del precio, una ruptura y su regreso, y en qué contextos esa lectura no sirve.",
+ "description": "Cómo se lee una consolidación, una ruptura y un retest, y en qué casos esa lectura no aplica. Contenido educativo.",
+ "intro": "{{t:consolidacion|Consolidación}}, {{t:ruptura|ruptura}} y {{t:retest|retest}} describen tres momentos de una misma secuencia.",
+ "teaser": [
+  {
+   "t": "p",
+   "x": "Esta guía explica qué se observa en cada momento y, sobre todo, qué condiciones hacen que la lectura no sea válida."
+  }
+ ],
+ "outline": [
+  "Qué se observa en cada fase",
+  "Cómo comprobarlo en el gráfico",
+  "Cuándo no aplica",
+  "Preguntas antes de usarlo"
+ ],
+ "sections": [
+  {
+   "id": "fases",
+   "title": "Qué se observa en cada fase",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Cada fase tiene rasgos observables: rango estrecho, cierre al otro lado de la zona y regreso a ella."
+    }
+   ]
+  },
+  {
+   "id": "comprobar",
+   "title": "Cómo comprobarlo",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Revisa gráficos pasados y apunta los casos donde la secuencia no se cumplió."
+    }
+   ]
+  },
+  {
+   "id": "noaplica",
+   "title": "Cuándo no aplica",
+   "blocks": [
+    {
+     "t": "warn",
+     "x": "Con poca liquidez, noticias recientes o zonas poco probadas, la lectura pierde sentido."
+    }
+   ]
+  },
+  {
+   "id": "preguntas",
+   "title": "Preguntas antes de usarlo",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "¿Qué la invalida?",
+      "¿En qué marco temporal se ve?",
+      "¿Qué ocurrió en los casos en que falló?"
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "kind": "guia",
+   "slug": "soporte-resistencia-estructura"
+  },
+  {
+   "kind": "clase",
+   "id": "estructura-3"
+  },
+  {
+   "kind": "clase",
+   "id": "niveles-2"
+  }
+ ]
+}

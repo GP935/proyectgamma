@@ -1,0 +1,88 @@
+{
+ "slug": "diario-de-trading",
+ "title": "Diario de trading",
+ "type": "plantilla",
+ "category": "plan",
+ "level": "intermedio",
+ "access": "pro",
+ "readMin": 8,
+ "updated": "2026-12-23",
+ "recommended": false,
+ "order": 9,
+ "summary": "Qué registrar de cada análisis y cada operación para aprender de ellos, con una plantilla para empezar.",
+ "description": "Cómo llevar un diario de trading útil: qué registrar, cómo revisarlo y plantilla para empezar. Contenido educativo.",
+ "intro": "Un {{t:diario|diario}} convierte la experiencia en información que puedes revisar.",
+ "teaser": [
+  {
+   "t": "p",
+   "x": "Lo que no se registra se recuerda mal. Un diario sencillo y constante vale más que uno detallado que se abandona."
+  }
+ ],
+ "outline": [
+  "Qué registrar",
+  "Plantilla",
+  "Cómo revisarlo",
+  "Errores comunes al llevarlo"
+ ],
+ "sections": [
+  {
+   "id": "registrar",
+   "title": "Qué registrar",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Contexto y marco temporal.",
+      "Qué observaste y qué lo invalidaba.",
+      "Qué hiciste y cómo te sentiste."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "plantilla",
+   "title": "Plantilla",
+   "blocks": [
+    {
+     "t": "check",
+     "items": [
+      "Fecha y mercado",
+      "Lectura del contexto",
+      "Invalidación definida",
+      "Resultado y lo aprendido"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "revisar",
+   "title": "Cómo revisarlo",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Dedica un rato fijo cada semana a leerlo y a escribir una conclusión práctica."
+    }
+   ]
+  },
+  {
+   "id": "errores",
+   "title": "Errores comunes",
+   "blocks": [
+    {
+     "t": "warn",
+     "x": "Registrar solo lo que salió bien impide aprender."
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "kind": "guia",
+   "slug": "plan-de-trading"
+  },
+  {
+   "kind": "guia",
+   "slug": "checklist-previa-a-operar"
+  }
+ ]
+}

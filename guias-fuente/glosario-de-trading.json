@@ -1,0 +1,27 @@
+{
+ "slug": "glosario-de-trading",
+ "title": "Glosario de trading",
+ "type": "glosario",
+ "category": "fundamentos",
+ "level": "inicial",
+ "access": "free",
+ "readMin": 6,
+ "updated": "2026-12-23",
+ "recommended": false,
+ "order": 4,
+ "summary": "Los términos técnicos que aparecen en las guías, explicados en una o dos frases.",
+ "description": "Glosario de trading en español: vela, soporte, resistencia, spread, apalancamiento y más, explicados de forma sencilla. Contenido educativo.",
+ "intro": "Consulta rápida de los términos que usamos en el resto de guías. Cuando uno aparece subrayado en otra guía, lleva aquí.",
+ "glossary": true,
+ "sections": [],
+ "related": [
+  {
+   "kind": "guia",
+   "slug": "como-leer-una-vela"
+  },
+  {
+   "kind": "clase",
+   "id": "estructura-1"
+  }
+ ]
+}

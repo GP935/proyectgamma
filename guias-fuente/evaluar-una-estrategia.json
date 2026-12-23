@@ -1,0 +1,83 @@
+{
+ "slug": "evaluar-una-estrategia",
+ "title": "Cómo evaluar una estrategia antes de usarla",
+ "type": "guia",
+ "category": "plan",
+ "level": "avanzado",
+ "access": "vip",
+ "readMin": 12,
+ "updated": "2026-12-23",
+ "recommended": false,
+ "order": 8,
+ "summary": "Un método para comprobar una idea con gráficos pasados y registrar también los casos que no la cumplen.",
+ "description": "Cómo evaluar una estrategia antes de usarla: reglas escritas, revisión histórica y registro de casos en contra. Contenido educativo.",
+ "intro": "Una idea que suena bien no está comprobada. Esta guía propone un método para ponerla a prueba.",
+ "teaser": [
+  {
+   "t": "p",
+   "x": "Evaluar es buscar los casos en los que la idea no funciona, no solo los que la confirman."
+  }
+ ],
+ "outline": [
+  "Reglas escritas",
+  "Revisión histórica",
+  "Qué registrar",
+  "Cuándo descartarla"
+ ],
+ "sections": [
+  {
+   "id": "reglas",
+   "title": "Reglas escritas",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Una estrategia evaluable se puede describir sin ambigüedad: qué se observa, qué la invalida."
+    }
+   ]
+  },
+  {
+   "id": "historica",
+   "title": "Revisión histórica",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "La {{t:backtesting|revisión histórica}} aplica la regla a gráficos pasados y cuenta los casos que cumplen y los que no."
+    }
+   ]
+  },
+  {
+   "id": "registrar",
+   "title": "Qué registrar",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Contexto de cada caso.",
+      "Si la regla se cumplió o no.",
+      "Qué se habría hecho distinto."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "descartar",
+   "title": "Cuándo descartarla",
+   "blocks": [
+    {
+     "t": "warn",
+     "x": "Un resultado pasado no anticipa uno futuro. La revisión sirve para detectar fallos, no para dar certeza."
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "kind": "guia",
+   "slug": "plan-de-trading"
+  },
+  {
+   "kind": "guia",
+   "slug": "diario-de-trading"
+  }
+ ]
+}

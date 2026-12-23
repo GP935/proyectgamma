@@ -1,0 +1,119 @@
+{
+ "slug": "forex-sinteticos-binarias",
+ "title": "Forex, sintéticos y binarias: qué es cada mercado y qué riesgos tiene",
+ "type": "guia",
+ "category": "fundamentos",
+ "level": "inicial",
+ "access": "free",
+ "readMin": 8,
+ "updated": "2026-12-23",
+ "recommended": true,
+ "order": 3,
+ "summary": "Diferencias entre forex, índices sintéticos y opciones binarias, y qué riesgo propio tiene cada uno.",
+ "description": "Qué son el forex, los índices sintéticos y las opciones binarias, en qué se diferencian y qué riesgos propios tiene cada mercado. Contenido educativo.",
+ "intro": "Los tres mercados se leen en un gráfico, pero funcionan distinto. Conocer esa diferencia es parte del análisis.",
+ "sections": [
+  {
+   "id": "forex",
+   "title": "Forex",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Es el mercado de pares de divisas. Su precio nace de la interacción de muchos participantes, y tiene horarios con más y menos {{t:liquidez|liquidez}}. Los costes incluyen el {{t:spread|spread}}."
+    },
+    {
+     "t": "warn",
+     "x": "El {{t:apalancamiento|apalancamiento}} amplifica ganancias y pérdidas por igual. Puede perderse más rápido de lo esperado."
+    }
+   ]
+  },
+  {
+   "id": "sinteticos",
+   "title": "Índices sintéticos",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Un {{t:sintetico|índice sintético}} lo genera un algoritmo; no depende de noticias ni de activos reales. Se opera a cualquier hora y su comportamiento se define por reglas del proveedor."
+    },
+    {
+     "t": "warn",
+     "x": "Al no existir un mercado externo, su precio depende del proveedor. Conviene leer sus condiciones y entender cómo se genera el movimiento."
+    }
+   ]
+  },
+  {
+   "id": "binarias",
+   "title": "Opciones binarias",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Una {{t:opcion-binaria|opción binaria}} tiene dos resultados posibles al vencimiento. Muchas se ofrecen {{t:otc|OTC}}, es decir, con el precio definido por quien las ofrece."
+    },
+    {
+     "t": "warn",
+     "x": "Pueden perderse por completo el importe puesto en juego. En algunos países su oferta está restringida; comprueba la normativa que te aplica."
+    }
+   ]
+  },
+  {
+   "id": "comparar",
+   "title": "Comparación",
+   "blocks": [
+    {
+     "t": "table",
+     "caption": "Rasgos de cada mercado",
+     "head": [
+      "Mercado",
+      "Qué es",
+      "Riesgo propio a revisar"
+     ],
+     "rows": [
+      [
+       "Forex",
+       "Pares de divisas",
+       "Apalancamiento y costes"
+      ],
+      [
+       "Sintéticos",
+       "Precio generado por algoritmo",
+       "Dependencia del proveedor"
+      ],
+      [
+       "Binarias",
+       "Dos resultados al vencimiento",
+       "Pérdida total del importe"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumen",
+   "title": "Resumen",
+   "blocks": [
+    {
+     "t": "sum",
+     "items": [
+      "Cada mercado tiene reglas y riesgos propios.",
+      "Estudiar el gráfico no sustituye entender cómo se forma el precio.",
+      "Esta guía es educativa y no recomienda ningún mercado."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "kind": "guia",
+   "slug": "gestion-del-riesgo"
+  },
+  {
+   "kind": "guia",
+   "slug": "glosario-de-trading"
+  },
+  {
+   "kind": "clase",
+   "id": "riesgo-1"
+  }
+ ]
+}

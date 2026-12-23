@@ -1,0 +1,103 @@
+{
+ "slug": "como-leer-una-vela",
+ "title": "Cómo leer una vela",
+ "type": "guia",
+ "category": "fundamentos",
+ "level": "inicial",
+ "access": "free",
+ "readMin": 5,
+ "updated": "2026-12-23",
+ "recommended": true,
+ "order": 1,
+ "summary": "Qué muestra una vela, cómo se distinguen cuerpo y mechas y por qué una sola vela no basta para sacar conclusiones.",
+ "description": "Aprende a leer una vela japonesa: apertura, cierre, máximo, mínimo, cuerpo y mechas. Guía educativa para empezar a analizar gráficos.",
+ "intro": "Casi todo el análisis de gráficos parte de la vela. Esta guía explica qué contiene y qué no.",
+ "sections": [
+  {
+   "id": "que-muestra",
+   "title": "Qué muestra una vela",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Cada {{t:vela|vela}} resume lo ocurrido en un periodo definido por el {{t:marco-temporal|marco temporal}}: dónde abrió el precio, dónde cerró, y cuál fue su máximo y su mínimo."
+    },
+    {
+     "t": "diagram",
+     "id": "vela",
+     "alt": "Dos velas, una con cierre por encima de la apertura y otra por debajo, con sus partes indicadas.",
+     "caption": "Anatomía de una vela: cuerpo, mechas, máximo y mínimo."
+    },
+    {
+     "t": "def",
+     "title": "Definición",
+     "x": "El {{t:cuerpo|cuerpo}} va de la apertura al cierre. Las {{t:mecha|mechas}} llegan hasta el máximo y el mínimo del periodo."
+    }
+   ]
+  },
+  {
+   "id": "como-leerla",
+   "title": "Cómo leerla",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Un cuerpo grande indica que el precio avanzó con decisión dentro del periodo.",
+      "Un cuerpo pequeño indica poco avance entre apertura y cierre.",
+      "Una mecha larga indica que el precio llegó lejos y volvió."
+     ]
+    },
+    {
+     "t": "ex",
+     "x": "Una vela con mecha larga hacia abajo y cierre cerca del máximo muestra que el precio bajó durante el periodo y regresó. Describe lo ocurrido; no dice qué pasará después."
+    }
+   ]
+  },
+  {
+   "id": "limites",
+   "title": "Qué no te dice",
+   "blocks": [
+    {
+     "t": "warn",
+     "x": "Una vela aislada no es una conclusión. Su significado depende del contexto: dónde está respecto a la {{t:estructura|estructura}}, a las zonas cercanas y al marco temporal."
+    },
+    {
+     "t": "p",
+     "x": "Antes de dar peso a una vela, pregúntate qué había antes, en qué zona se formó y qué la contradiría."
+    }
+   ]
+  },
+  {
+   "id": "resumen",
+   "title": "Resumen",
+   "blocks": [
+    {
+     "t": "sum",
+     "items": [
+      "La vela resume apertura, cierre, máximo y mínimo.",
+      "Cuerpo y mechas describen cómo se movió el precio.",
+      "Se interpreta siempre en contexto, nunca sola."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "kind": "guia",
+   "slug": "soporte-resistencia-estructura"
+  },
+  {
+   "kind": "guia",
+   "slug": "glosario-de-trading"
+  },
+  {
+   "kind": "clase",
+   "id": "estructura-1"
+  },
+  {
+   "kind": "libro",
+   "title": "Lectura de gráficos desde cero",
+   "note": "Biblioteca"
+  }
+ ]
+}

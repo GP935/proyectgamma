@@ -1,0 +1,98 @@
+{
+ "slug": "plan-de-trading",
+ "title": "Cómo construir tu plan de trading",
+ "type": "plantilla",
+ "category": "plan",
+ "level": "intermedio",
+ "access": "pro",
+ "readMin": 10,
+ "updated": "2026-12-23",
+ "recommended": false,
+ "order": 5,
+ "summary": "Un documento propio con tus mercados, condiciones y límites, para decidir con calma y no sobre la marcha.",
+ "description": "Cómo construir un plan de trading propio paso a paso, con una plantilla para completar. Contenido educativo.",
+ "intro": "Un {{t:plan-de-trading|plan de trading}} no promete nada: ordena tus decisiones antes de que haya presión.",
+ "teaser": [
+  {
+   "t": "p",
+   "x": "Un plan reduce las decisiones improvisadas. Responde por escrito a qué vas a estudiar, en qué condiciones y qué límites te pones."
+  }
+ ],
+ "outline": [
+  "Qué incluye un plan",
+  "Pasos para construirlo",
+  "Plantilla para completar",
+  "Cuándo revisarlo"
+ ],
+ "sections": [
+  {
+   "id": "incluye",
+   "title": "Qué incluye un plan",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Mercados y marcos temporales que vas a estudiar.",
+      "Condiciones que debe cumplir una lectura para tomarse en cuenta.",
+      "Límites de riesgo y condiciones para detenerte."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pasos",
+   "title": "Pasos para construirlo",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "Define el mercado y el marco temporal.",
+      "Escribe qué observas y qué lo invalida.",
+      "Fija los límites de riesgo por operación y por jornada.",
+      "Decide cada cuánto revisarás el plan."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "plantilla",
+   "title": "Plantilla para completar",
+   "blocks": [
+    {
+     "t": "check",
+     "items": [
+      "Mercado y marco temporal elegidos",
+      "Condiciones de lectura escritas",
+      "Invalidación definida antes de actuar",
+      "Límite de riesgo por jornada definido",
+      "Fecha de la próxima revisión"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "revisar",
+   "title": "Cuándo revisarlo",
+   "blocks": [
+    {
+     "t": "warn",
+     "x": "Cambiar el plan en mitad de una mala jornada es un motivo para parar, no para modificar reglas."
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "kind": "guia",
+   "slug": "gestion-del-riesgo"
+  },
+  {
+   "kind": "guia",
+   "slug": "diario-de-trading"
+  },
+  {
+   "kind": "clase",
+   "id": "riesgo-2"
+  }
+ ]
+}

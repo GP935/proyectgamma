@@ -1,0 +1,84 @@
+{
+ "slug": "gestion-del-riesgo",
+ "title": "Gestión del riesgo",
+ "type": "guia",
+ "category": "riesgo",
+ "level": "intermedio",
+ "access": "pro",
+ "readMin": 9,
+ "updated": "2026-12-23",
+ "recommended": false,
+ "order": 6,
+ "summary": "Cómo decidir cuánto estás dispuesto a perder antes de analizar, y qué límites ayudan a sostener el estudio.",
+ "description": "Guía de gestión del riesgo en trading: tamaño de posición, invalidación y límites diarios. Contenido educativo.",
+ "intro": "Antes de decidir qué analizar, define cuánto estás dispuesto a perder y cómo lo vas a limitar.",
+ "teaser": [
+  {
+   "t": "p",
+   "x": "El riesgo se decide antes de mirar el gráfico. Esta guía explica cómo hacerlo con reglas simples y comprobables."
+  }
+ ],
+ "outline": [
+  "Riesgo por operación",
+  "Invalidación y tamaño",
+  "Límites por jornada",
+  "Cómo medir el drawdown"
+ ],
+ "sections": [
+  {
+   "id": "operacion",
+   "title": "Riesgo por operación",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Fija una cantidad máxima que aceptas perder en una sola operación, una fracción pequeña y constante de tu capital."
+    }
+   ]
+  },
+  {
+   "id": "tamano",
+   "title": "Invalidación y tamaño",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "El tamaño de la posición sale de la distancia a la invalidación y del riesgo máximo, no del ánimo del momento."
+    }
+   ]
+  },
+  {
+   "id": "jornada",
+   "title": "Límites por jornada",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Define un límite diario y otro semanal. Al alcanzarlos, se detiene el día."
+    }
+   ]
+  },
+  {
+   "id": "drawdown",
+   "title": "Cómo medir el drawdown",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "El {{t:drawdown|drawdown}} mide la caída desde el último máximo del capital y sirve para decidir cuándo reducir el tamaño."
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "kind": "guia",
+   "slug": "plan-de-trading"
+  },
+  {
+   "kind": "clase",
+   "id": "riesgo-2"
+  },
+  {
+   "kind": "libro",
+   "title": "Gestión del riesgo aplicada",
+   "note": "Biblioteca"
+  }
+ ]
+}

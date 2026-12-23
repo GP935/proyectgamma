@@ -1,0 +1,91 @@
+{
+ "slug": "checklist-previa-a-operar",
+ "title": "Checklist previa a operar",
+ "type": "checklist",
+ "category": "plan",
+ "level": "inicial",
+ "access": "pro",
+ "readMin": 4,
+ "updated": "2026-12-23",
+ "recommended": false,
+ "order": 10,
+ "summary": "Una lista corta para repasar antes de cada sesión: contexto, límites y estado propio.",
+ "description": "Checklist para repasar antes de cada sesión de trading: contexto, límites de riesgo y estado propio. Contenido educativo.",
+ "intro": "Una lista corta antes de empezar evita decisiones tomadas por costumbre o por prisa.",
+ "teaser": [
+  {
+   "t": "p",
+   "x": "Repasa estos puntos antes de cada sesión; si alguno no se cumple, la respuesta es esperar."
+  }
+ ],
+ "outline": [
+  "Contexto",
+  "Límites",
+  "Estado propio",
+  "Después de la sesión"
+ ],
+ "sections": [
+  {
+   "id": "contexto",
+   "title": "Contexto",
+   "blocks": [
+    {
+     "t": "check",
+     "items": [
+      "Revisé el marco temporal mayor",
+      "Identifiqué zonas cercanas",
+      "Sé qué invalidaría mi lectura"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limites",
+   "title": "Límites",
+   "blocks": [
+    {
+     "t": "check",
+     "items": [
+      "Mi límite de riesgo del día está definido",
+      "Sé cuándo me detengo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "estado",
+   "title": "Estado propio",
+   "blocks": [
+    {
+     "t": "check",
+     "items": [
+      "Descansé lo suficiente",
+      "No estoy intentando recuperar una pérdida"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "despues",
+   "title": "Después de la sesión",
+   "blocks": [
+    {
+     "t": "check",
+     "items": [
+      "Anoté lo ocurrido en mi diario"
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "kind": "guia",
+   "slug": "diario-de-trading"
+  },
+  {
+   "kind": "guia",
+   "slug": "gestion-del-riesgo"
+  }
+ ]
+}

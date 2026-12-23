@@ -1,0 +1,56 @@
+@page { margin: 18mm 16mm; }
+
+@media print {
+  .site-header, .nav-panel, .nav-scrim, .site-footer, .skip-link, .read-progress, .guide-actions, .guide-toc, .guide-gate,
+  .guide-teaser::after, .term-pop { display: none !important; }
+
+  html, body, .guide { background: #fff !important; color: #000 !important; }
+  body { font-size: 11pt; line-height: 1.5; }
+  .guide { display: block; padding: 0; max-width: none; }
+  .guide-layout { display: block; padding: 0; }
+  .guide-head { padding: 0 0 8pt; border-bottom: 1px solid #000; }
+  .guide-head h1 { max-width: none; font-size: 20pt; }
+  .guide-lede { color: #000; font-size: 12pt; }
+  .guide-kicker, .guide-meta, .guide-meta__k, .guide-crumbs { color: #000; }
+  .guide-access { color: #000; background: transparent; border: 1px solid #000; }
+  .guide-access::before { display: none; }
+
+  .guide-body { max-width: none; font-size: 11pt; line-height: 1.5; color: #000; }
+  .guide-body h2 { font-size: 14pt; break-after: avoid; }
+  .guide-body h3 { font-size: 12pt; break-after: avoid; }
+  .guide-body p, .guide-body li { orphans: 3; widows: 3; color: #000; }
+  .guide-sec { break-inside: auto; }
+
+  .callout, .callout--sum, .callout--warn, .callout--ex {
+    color: #000; background: #fff; border: 1px solid #000; border-left-width: 4px; border-radius: 0; padding: 8pt; break-inside: avoid;
+  }
+  .callout--warn { border-width: 2px; border-left-width: 6px; }
+  .callout--ex { border-left-style: dashed; }
+  .callout__label { color: #000; }
+
+  .table-wrap { overflow: visible; border: 0; background: #fff; }
+  .guide-table { min-width: 0; width: 100%; font-size: 10pt; break-inside: avoid; }
+  .guide-table :is(th, td) { border: 1px solid #000; color: #000; background: #fff; }
+  .guide-diagram { break-inside: avoid; }
+  .guide-diagram__svg { background: #fff; border: 1px solid #000; max-width: 100%; }
+  .d-wick, .d-body, .d-path { stroke: #000; }
+  .d-body--up { fill: #000; }
+  .d-body--down { fill: #fff; }
+  .d-zone { fill: #eee; stroke: #000; }
+  .d-label, .d-sub { fill: #000; }
+
+  .checklist li { break-inside: avoid; border-color: #000; }
+  .checklist input { border-color: #000; background: #fff; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .checklist input:checked { background: #000; }
+  .checklist input:checked + span { text-decoration: none; color: #000; }
+
+  a { color: #000; text-decoration: underline; }
+  .term { text-decoration: none; }
+  .guide-body a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 9pt; word-break: break-all; }
+  .guide-related { break-inside: avoid; border-top: 1px solid #000; }
+  .rel__kind { color: #000; border-color: #000; }
+  .guide-related a[href^="../"]::after, .guide-related a[href^="http"]::after { content: none; }
+
+  .edu-note, .guide-disclaimer { color: #000; background: #fff; border: 0; border-top: 1px solid #000; padding: 6pt 0 0; font-size: 9pt; }
+  h1, h2, h3 { break-after: avoid; }
+}

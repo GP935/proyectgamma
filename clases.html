@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clases | Gamma Proyect</title>
+  <meta name="description" content="Biblioteca de clases grabadas organizada por módulos. Estudia en orden y retoma donde lo dejaste. Contenido educativo.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0D0E11">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="style.css?v=20261223a">
+  <script src="plans-config.js?v=20261219a"></script>
+  <script src="clases-data.js?v=20261222a" defer></script>
+  <script src="script.js?v=20261223a" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header" data-header="solid">
+    <a class="logo" data-header-brand href="index.html" aria-label="Inicio"><span data-brand>Gamma Proyect</span></a>
+    <a class="btn btn--outline-neon btn--pill site-header__cta" href="index.html#clase-muestra">Clase de muestra</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menú" data-nav-toggle>
+      <span class="nav-toggle__label" data-nav-label>Menú</span>
+    </button>
+  </header>
+    <nav id="site-nav" class="site-nav nav-panel" aria-label="Principal" data-nav-panel>
+      <div class="nav-panel__bg" aria-hidden="true"></div>
+      <div class="nav-panel__sheet nav-panel__sheet--l" aria-hidden="true"></div>
+      <div class="nav-panel__sheet nav-panel__sheet--r" aria-hidden="true"></div>
+      <span class="nav-panel__seam" aria-hidden="true"></span>
+      <div class="nav-panel__halo" aria-hidden="true"></div>
+      <div class="nav-panel__content">
+        <div class="nav-group">
+          <p class="nav-group__title" id="nav-g-aprender" data-nav-field="group-1">Aprender</p>
+          <ul aria-labelledby="nav-g-aprender">
+            <li><a href="metodo.html" data-nav-section="metodo">Método</a></li>
+            <li><a href="clases.html" aria-current="page">Clases</a></li>
+            <li><a href="bot.html">Bot asistente</a></li>
+            <li><a href="recursos.html">Recursos</a></li>
+          </ul>
+        </div>
+        <div class="nav-group">
+          <p class="nav-group__title" id="nav-g-academia" data-nav-field="group-2">Academia</p>
+          <ul aria-labelledby="nav-g-academia">
+            <li><a href="planes.html" data-nav-section="planes">Planes</a></li>
+            <li><a href="comunidades.html">Comunidades</a></li>
+            <li><a href="afiliados.html" data-nav-section="afiliados">Afiliados</a></li>
+          </ul>
+        </div>
+        <div class="nav-group">
+          <p class="nav-group__title" id="nav-g-ayuda" data-nav-field="group-3">Ayuda</p>
+          <ul aria-labelledby="nav-g-ayuda">
+            <li><a href="faq.html" data-nav-section="faq">FAQ</a></li>
+          </ul>
+        </div>
+        <a class="btn btn--outline-neon btn--pill nav-panel__cta" href="index.html#clase-muestra">Clase de muestra</a>
+      </div>
+      <p class="nav-panel__foot">El trading conlleva riesgo. Contenido educativo, no es consejo de inversión.</p>
+    </nav>
+    <div class="nav-scrim" data-nav-scrim hidden aria-hidden="true"></div>
+
+  <main id="contenido" class="clases" data-clases>
+    <section class="sec sec--graphite clases-head" aria-labelledby="clases-title">
+      <p class="sec__label">/ Clases</p>
+      <h1 id="clases-title" class="sec__title">Clases grabadas</h1>
+      <p class="sec__lede" data-clases-field="lede">Estudia por módulos, en orden, y retoma justo donde lo dejaste.</p>
+      <p class="clases-summary" data-clases-summary aria-live="polite"></p>
+      <a class="btn btn--primary clases-continue" href="#/" data-clases-continue hidden>Continuar donde lo dejaste</a>
+      <noscript><p class="clases-noscript">Esta biblioteca necesita JavaScript para mostrar las clases. Puedes ver los planes en <a href="planes.html">Planes</a>.</p></noscript>
+    </section>
+
+    <section class="sec sec--bone clases-body" aria-label="Biblioteca de clases">
+      <p class="clases-status" data-clases-status role="status" aria-live="polite">Cargando clases…</p>
+
+      <!-- VISTA 1 · CATALOGO DE MODULOS (#/) -->
+      <div class="clases-view" data-view="catalog" hidden>
+        <form class="clases-search" role="search" data-clases-search-form>
+          <label class="clases-search__label" for="clases-q">Buscar una clase</label>
+          <input class="clases-search__input" id="clases-q" type="search" name="q" placeholder="Estructura, niveles, riesgo…" autocomplete="off" data-clases-search>
+          <fieldset class="clases-filter" data-clases-filter>
+            <legend class="sr-only">Filtrar por estado</legend>
+            <label><input type="radio" name="estado" value="all" checked><span>Todas</span></label>
+            <label><input type="radio" name="estado" value="sample"><span>De muestra</span></label>
+            <label><input type="radio" name="estado" value="in-progress"><span>En curso</span></label>
+            <label><input type="radio" name="estado" value="done"><span>Completadas</span></label>
+          </fieldset>
+        </form>
+        <p class="clases-count" data-clases-count aria-live="polite"></p>
+        <ul class="module-grid" data-module-grid></ul>
+        <ul class="clases-results" data-clases-results hidden></ul>
+        <div class="clases-empty" data-clases-empty hidden>
+          <p class="clases-empty__title">No hay clases con esos criterios.</p>
+          <button class="btn btn--ghost" type="button" data-clases-reset>Quitar filtros</button>
+        </div>
+      </div>
+
+      <!-- VISTA 2 · MODULO (#/m/{id}) -->
+      <div class="clases-view" data-view="module" hidden>
+        <nav class="clases-crumbs" aria-label="Ruta"><a href="#/">Todas las clases</a> <span aria-hidden="true">/</span> <span data-module-crumb></span></nav>
+        <header class="module-head">
+          <p class="module-head__kicker" data-module-kicker></p>
+          <h2 class="module-head__title" tabindex="-1" data-module-title></h2>
+          <p class="module-head__text" data-module-text></p>
+          <p class="module-head__meta" data-module-meta></p>
+        </header>
+        <ol class="lesson-rows" data-module-lessons></ol>
+      </div>
+
+      <!-- VISTA 3 · LECCION (#/l/{id}) -->
+      <div class="clases-view" data-view="lesson" hidden>
+        <nav class="clases-crumbs" aria-label="Ruta"><a href="#/">Todas las clases</a> <span aria-hidden="true">/</span> <a href="#/" data-lesson-module-link></a></nav>
+        <div class="lesson-layout">
+          <article class="lesson-main" aria-labelledby="lesson-title">
+            <div class="player" data-player data-player-state="idle">
+              <div class="player__poster" data-player-poster aria-hidden="true"></div>
+              <div class="player__slot" data-player-slot></div>
+              <button class="player__play" type="button" data-player-play aria-label="Reproducir la lección"><span class="player__play-icon" aria-hidden="true"></span></button>
+              <div class="player__lock" data-player-lock hidden>
+                <p class="player__lock-title" data-lock-title>Esta lección es de un plan superior.</p>
+                <p class="player__lock-text" data-lock-text></p>
+                <a class="btn btn--primary" href="planes.html" data-lock-cta>Ver planes</a>
+              </div>
+              <p class="player__loading" data-player-loading hidden role="status">Cargando el video…</p>
+              <p class="player__error" data-player-error hidden role="alert">No se pudo cargar el video. <button class="btn btn--ghost" type="button" data-player-retry>Reintentar</button></p>
+            </div>
+            <header class="lesson-head">
+              <p class="lesson-head__kicker" data-lesson-kicker></p>
+              <h2 id="lesson-title" class="lesson-head__title" tabindex="-1" data-lesson-title></h2>
+              <p class="lesson-head__meta"><span data-lesson-duration></span> · <span class="lesson-badge" data-lesson-badge></span></p>
+              <p class="lesson-head__text" data-lesson-text></p>
+              <button class="btn btn--glass" type="button" aria-pressed="false" data-lesson-complete>Marcar como completada</button>
+            </header>
+            <nav class="lesson-pager" aria-label="Lecciones anterior y siguiente">
+              <a class="lesson-pager__link lesson-pager__link--prev" href="#/" data-lesson-prev hidden><span class="lesson-pager__dir">Anterior</span><span class="lesson-pager__name" data-lesson-prev-name></span></a>
+              <a class="lesson-pager__link lesson-pager__link--next" href="#/" data-lesson-next hidden><span class="lesson-pager__dir">Siguiente</span><span class="lesson-pager__name" data-lesson-next-name></span></a>
+            </nav>
+            <section class="lesson-resources" aria-labelledby="lesson-res-title" data-lesson-resources hidden>
+              <h3 id="lesson-res-title" class="lesson-resources__title">Recursos de la lección</h3>
+              <ul class="lesson-resources__list" data-lesson-resources-list></ul>
+            </section>
+          </article>
+          <aside class="lesson-list" aria-label="Lecciones del curso">
+            <h3 class="lesson-list__title">Contenido</h3>
+            <div class="lesson-list__modules" data-lesson-list></div>
+          </aside>
+        </div>
+      </div>
+
+      <p class="clases-notfound" data-clases-notfound hidden>No encontramos esa clase. <a href="#/">Volver al catálogo</a></p>
+    </section>
+
+    <!-- PLANTILLAS (el contenido sale de clases-data.js; no editar clases a mano aqui) -->
+    <template data-tpl="module-card">
+      <li class="module-card" data-module-id>
+        <a class="module-card__link" href="#/">
+          <div class="module-card__thumb" data-module-thumb aria-hidden="true"></div>
+          <p class="module-card__kicker" data-f="kicker"></p>
+          <h3 class="module-card__title" data-f="title"></h3>
+          <p class="module-card__meta" data-f="meta"></p>
+          <p class="module-card__progress"><span class="module-card__bar" aria-hidden="true"><i data-f="bar"></i></span><span data-f="progress"></span></p>
+        </a>
+      </li>
+    </template>
+    <template data-tpl="lesson-row">
+      <li class="lesson-row" data-lesson-id data-state="pending" data-access="open">
+        <a class="lesson-row__link" href="#/">
+          <span class="lesson-row__state" data-f="state"></span>
+          <span class="lesson-row__main"><span class="lesson-row__title" data-f="title"></span><span class="lesson-row__sub" data-f="sub"></span></span>
+          <span class="lesson-row__lock" data-f="lock" hidden>Bloqueada</span>
+        </a>
+      </li>
+    </template>
+    <template data-tpl="list-module">
+      <details class="list-module" data-module-id>
+        <summary class="list-module__summary"><span data-f="title"></span><span class="list-module__count" data-f="count"></span></summary>
+        <ol class="list-module__lessons" data-f="lessons"></ol>
+      </details>
+    </template>
+    <template data-tpl="resource">
+      <li class="resource" data-access="open">
+        <a class="resource__link" href="#" data-f="link"><span data-f="label"></span><span class="resource__type" data-f="type"></span></a>
+        <span class="resource__lock" data-f="lock" hidden>Bloqueado</span>
+      </li>
+    </template>
+  </main>
+
+  <footer class="site-footer sec--graphite">
+    <div class="site-footer__top">
+      <a class="logo" href="index.html"><span data-brand>Gamma Proyect</span></a>
+      <nav aria-label="Pie">
+        <ul>
+          <li><a href="metodo.html">Método</a></li>
+          <li><a href="clases.html">Clases</a></li>
+          <li><a href="bot.html">Bot asistente</a></li>
+          <li><a href="planes.html">Planes</a></li>
+          <li><a href="comunidades.html">Comunidades</a></li>
+          <li><a href="afiliados.html">Afiliados</a></li>
+          <li><a href="recursos.html">Recursos</a></li>
+          <li><a href="legal.html">Legal y riesgo</a></li>
+          <li><a href="legal.html#terminos">Términos</a></li>
+          <li><a href="legal.html#privacidad">Privacidad</a></li>
+          <li><a href="faq.html">FAQ y contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+    <address class="company-data">
+      <span><strong>Razón social:</strong> <mark class="todo">por definir</mark></span>
+      <span><strong>RUC:</strong> <mark class="todo">por definir</mark></span>
+      <span><strong>Soporte:</strong> <mark class="todo">correo y horario por definir</mark></span>
+    </address>
+    <aside class="risk-banner" aria-label="Aviso de riesgo">
+      <strong>Aviso de riesgo.</strong> Operar en mercados financieros conlleva un alto riesgo y puede resultar en la pérdida de todo el capital. Nada de lo publicado en este sitio es seguro ni constituye consejo de inversión o recomendación personalizada. El contenido es únicamente educativo. Los resultados pasados no anticipan resultados futuros.
+    </aside>
+    <p class="site-footer__legal">&copy; <span data-year>2026</span> <span data-brand>Gamma Proyect</span>. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>

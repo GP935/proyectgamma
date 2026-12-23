@@ -1,0 +1,116 @@
+{
+ "slug": "soporte-resistencia-estructura",
+ "title": "Soporte, resistencia y estructura de mercado",
+ "type": "guia",
+ "category": "estructura",
+ "level": "inicial",
+ "access": "free",
+ "readMin": 7,
+ "updated": "2026-12-23",
+ "recommended": true,
+ "order": 2,
+ "summary": "Cómo se identifican zonas donde el precio reaccionó antes y cómo describir la estructura con máximos y mínimos.",
+ "description": "Qué son el soporte, la resistencia y la estructura de mercado, cómo identificarlos en un gráfico y por qué son zonas y no líneas exactas.",
+ "intro": "Dos ideas ordenan buena parte del análisis: zonas donde el precio ya reaccionó y la secuencia de máximos y mínimos que forma.",
+ "sections": [
+  {
+   "id": "zonas",
+   "title": "Soporte y resistencia",
+   "blocks": [
+    {
+     "t": "def",
+     "title": "Definición",
+     "x": "Un {{t:soporte|soporte}} es una zona donde el precio frenó o revirtió una caída. Una {{t:resistencia|resistencia}} es su equivalente al alza."
+    },
+    {
+     "t": "diagram",
+     "id": "niveles",
+     "alt": "Gráfico esquemático con una zona de soporte abajo y una de resistencia arriba, con el precio rebotando entre ambas.",
+     "caption": "Zonas de soporte y resistencia sobre un recorrido de precio ilustrativo."
+    },
+    {
+     "t": "p",
+     "x": "Se dibujan como bandas, no como líneas exactas: el precio rara vez reacciona en un único valor."
+    }
+   ]
+  },
+  {
+   "id": "estructura",
+   "title": "Estructura de mercado",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "La {{t:estructura|estructura}} describe la secuencia de máximos y mínimos. Si ambos se desplazan hacia arriba, hablamos de {{t:tendencia|tendencia}} alcista; si hacia abajo, bajista. Si se mantienen entre un techo y un suelo, es un {{t:rango|rango}}."
+    },
+    {
+     "t": "table",
+     "caption": "Lectura básica de la estructura",
+     "head": [
+      "Se observa",
+      "Se describe como"
+     ],
+     "rows": [
+      [
+       "Máximos y mínimos cada vez más altos",
+       "Tendencia alcista"
+      ],
+      [
+       "Máximos y mínimos cada vez más bajos",
+       "Tendencia bajista"
+      ],
+      [
+       "Máximos y mínimos dentro de un techo y un suelo",
+       "Rango"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cuando-no",
+   "title": "Cuándo no aplica",
+   "blocks": [
+    {
+     "t": "warn",
+     "x": "Una zona es menos útil si apenas fue tocada, si el gráfico tiene poco historial o si la {{t:volatilidad|volatilidad}} cambió mucho. Una zona rota deja de describir el comportamiento reciente."
+    },
+    {
+     "t": "p",
+     "x": "Para comprobar una zona, revisa cuántas veces reaccionó el precio y en qué marcos temporales se ve."
+    }
+   ]
+  },
+  {
+   "id": "resumen",
+   "title": "Resumen",
+   "blocks": [
+    {
+     "t": "sum",
+     "items": [
+      "Soportes y resistencias son zonas, no líneas exactas.",
+      "La estructura se describe con máximos y mínimos.",
+      "Toda lectura necesita una condición que la invalide."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "kind": "guia",
+   "slug": "como-leer-una-vela"
+  },
+  {
+   "kind": "guia",
+   "slug": "consolidacion-ruptura-retest"
+  },
+  {
+   "kind": "clase",
+   "id": "niveles-1"
+  },
+  {
+   "kind": "clase",
+   "id": "estructura-2"
+  }
+ ]
+}

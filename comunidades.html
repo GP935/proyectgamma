@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Comunidades | Gamma Proyect</title>
+  <meta name="description" content="Espacios de comunidad por plan: Telegram, Discord y soporte por WhatsApp. Contenido educativo.">
+  <meta name="theme-color" content="#0D0E11">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="style.css?v=20261223a">
+  <script src="plans-config.js?v=20261219a"></script>
+  <script src="comunidades-data.js?v=20261222a" defer></script>
+  <script src="script.js?v=20261223a" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header" data-header="solid">
+    <a class="logo" data-header-brand href="index.html" aria-label="Inicio"><span data-brand>Gamma Proyect</span></a>
+    <a class="btn btn--outline-neon btn--pill site-header__cta" href="index.html#clase-muestra">Clase de muestra</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menú" data-nav-toggle>
+      <span class="nav-toggle__label" data-nav-label>Menú</span>
+    </button>
+  </header>
+    <nav id="site-nav" class="site-nav nav-panel" aria-label="Principal" data-nav-panel>
+      <div class="nav-panel__bg" aria-hidden="true"></div>
+      <div class="nav-panel__sheet nav-panel__sheet--l" aria-hidden="true"></div>
+      <div class="nav-panel__sheet nav-panel__sheet--r" aria-hidden="true"></div>
+      <span class="nav-panel__seam" aria-hidden="true"></span>
+      <div class="nav-panel__halo" aria-hidden="true"></div>
+      <div class="nav-panel__content">
+        <div class="nav-group">
+          <p class="nav-group__title" id="nav-g-aprender" data-nav-field="group-1">Aprender</p>
+          <ul aria-labelledby="nav-g-aprender">
+            <li><a href="metodo.html" data-nav-section="metodo">Método</a></li>
+            <li><a href="clases.html">Clases</a></li>
+            <li><a href="bot.html">Bot asistente</a></li>
+            <li><a href="recursos.html">Recursos</a></li>
+          </ul>
+        </div>
+        <div class="nav-group">
+          <p class="nav-group__title" id="nav-g-academia" data-nav-field="group-2">Academia</p>
+          <ul aria-labelledby="nav-g-academia">
+            <li><a href="planes.html" data-nav-section="planes">Planes</a></li>
+            <li><a href="comunidades.html" aria-current="page">Comunidades</a></li>
+            <li><a href="afiliados.html" data-nav-section="afiliados">Afiliados</a></li>
+          </ul>
+        </div>
+        <div class="nav-group">
+          <p class="nav-group__title" id="nav-g-ayuda" data-nav-field="group-3">Ayuda</p>
+          <ul aria-labelledby="nav-g-ayuda">
+            <li><a href="faq.html" data-nav-section="faq">FAQ</a></li>
+          </ul>
+        </div>
+        <a class="btn btn--outline-neon btn--pill nav-panel__cta" href="index.html#clase-muestra">Clase de muestra</a>
+      </div>
+      <p class="nav-panel__foot">El trading conlleva riesgo. Contenido educativo, no es consejo de inversión.</p>
+    </nav>
+    <div class="nav-scrim" data-nav-scrim hidden aria-hidden="true"></div>
+
+  <main id="contenido" class="comunidades" data-comunidades>
+    <section class="sec sec--graphite comm-head" aria-labelledby="comm-title">
+      <p class="sec__label">/ Comunidades</p>
+      <h1 id="comm-title" class="sec__title">Comunidades</h1>
+      <p class="sec__lede">Espacios de estudio para aprender con otros alumnos. Cada canal corresponde a un plan.</p>
+      <p class="comm-edu" role="note">La comunidad es un espacio de estudio. No ofrece asesoramiento de inversión ni promesas de resultados.</p>
+    </section>
+
+    <section class="sec sec--bone comm-net" aria-labelledby="net-title">
+      <h2 id="net-title" class="sec__title">Tu red, por niveles</h2>
+      <p class="sec__lede">Cuanto más alto el plan, más canales se desbloquean. Los canales de tu plan aparecen activos; los demás, atenuados.</p>
+      <figure class="community-net" data-community-net>
+        <div class="community-net__stage">
+          <svg class="community-net__svg" viewBox="0 0 640 430" aria-hidden="true" focusable="false">
+          <circle class="net-ring" cx="320" cy="215" r="85"/><text class="net-ring__label" x="384" y="151">Básico</text>
+          <circle class="net-ring" cx="320" cy="215" r="140"/><text class="net-ring__label" x="423" y="112">Pro</text>
+          <circle class="net-ring" cx="320" cy="215" r="195"/><text class="net-ring__label" x="462" y="73">VIP</text>
+          <line class="net-link" data-net-link="tg-basic" x1="320" y1="215" x2="240.1" y2="185.9"/>
+          <line class="net-link" data-net-link="tg-pro" x1="320" y1="215" x2="320.0" y2="75.0"/>
+          <line class="net-link" data-net-link="tg-vip" x1="320" y1="215" x2="457.9" y2="352.9"/>
+          <line class="net-link" data-net-link="discord" x1="320" y1="215" x2="399.9" y2="185.9"/>
+          <line class="net-link" data-net-link="whatsapp" x1="320" y1="215" x2="298.0" y2="297.1"/>
+          <g class="net-core"><circle cx="320" cy="215" r="30"/><circle class="net-core__pulse" cx="320" cy="215" r="30"/><text x="320" y="220" text-anchor="middle">Tú</text></g>
+          <g class="net-node" data-net-node="tg-basic" transform="translate(181.1 170.9)"><rect width="118" height="30" rx="15"/><text x="59.0" y="19" text-anchor="middle">Telegram Básico</text></g>
+          <g class="net-node is-locked" data-net-node="tg-pro" transform="translate(261.0 60.0)"><rect width="118" height="30" rx="15"/><text x="59.0" y="19" text-anchor="middle">Telegram Pro</text></g>
+          <g class="net-node is-locked" data-net-node="tg-vip" transform="translate(398.9 337.9)"><rect width="118" height="30" rx="15"/><text x="59.0" y="19" text-anchor="middle">Telegram VIP</text></g>
+          <g class="net-node" data-net-node="discord" transform="translate(340.9 170.9)"><rect width="118" height="30" rx="15"/><text x="59.0" y="19" text-anchor="middle">Discord</text></g>
+          <g class="net-node" data-net-node="whatsapp" transform="translate(239.0 282.1)"><rect width="118" height="30" rx="15"/><text x="59.0" y="19" text-anchor="middle">Soporte</text></g>
+          </svg>
+        </div>
+        <figcaption class="community-net__legend"><ul aria-label="Niveles"><li><span class="legend-dot legend-dot--basic"></span>Básico</li><li><span class="legend-dot legend-dot--pro"></span>Pro</li><li><span class="legend-dot legend-dot--vip"></span>VIP</li></ul><p>Esquema ilustrativo. El detalle de cada canal está en las tarjetas.</p></figcaption>
+      </figure>
+    </section>
+
+    <section class="sec sec--graphite comm-channels" id="canales" aria-labelledby="canales-title">
+      <h2 id="canales-title" class="sec__title">Un canal para cada plan</h2>
+      <p class="sec__note" id="acceso">Los enlaces de invitación se entregan tras la activación de tu plan. No se publican en esta página.</p>
+      <ul class="channel-grid" data-channel-grid>
+        <li class="channel-card" id="canal-tg-basic" data-channel="tg-basic" data-min-plan="basic" data-kind="group" data-access="open">
+          <p class="channel-card__platform" data-f="platform">Telegram</p>
+          <h3 class="channel-card__title" data-f="name">Telegram Básico</h3>
+          <p class="channel-card__plan"><span class="plan-chip" data-f="plan">Todos los planes</span> <span class="channel-card__status" data-f="status">Incluido en tu plan</span></p>
+          <p class="channel-card__does" data-f="does">Avisos de la academia, dudas generales y material introductorio.</p>
+          <p class="channel-card__note" data-f="delivery">Tras la activación del plan recibirás el enlace por un medio seguro.</p>
+          <div class="channel-card__action" data-f="action"><a class="btn btn--outline-neon btn--pill" href="#acceso" data-channel-cta aria-disabled="true" data-join-url="">Unirme · enlace tras la activación</a></div>
+        </li>
+        <li class="channel-card" id="canal-tg-pro" data-channel="tg-pro" data-min-plan="pro" data-kind="group" data-access="locked">
+          <p class="channel-card__platform" data-f="platform">Telegram</p>
+          <h3 class="channel-card__title" data-f="name">Telegram Pro</h3>
+          <p class="channel-card__plan"><span class="plan-chip" data-f="plan">Desde Pro</span> <span class="channel-card__status" data-f="status">Disponible desde el plan Pro</span></p>
+          <p class="channel-card__does" data-f="does">Debate de las clases, resolución de dudas entre alumnos y repaso de conceptos.</p>
+          <p class="channel-card__note" data-f="delivery">Tras la activación del plan recibirás el enlace por un medio seguro.</p>
+          <div class="channel-card__action" data-f="action"><a class="btn btn--primary" href="planes.html" data-channel-cta>Mejorar de plan</a></div>
+        </li>
+        <li class="channel-card" id="canal-tg-vip" data-channel="tg-vip" data-min-plan="vip" data-kind="group" data-access="locked">
+          <p class="channel-card__platform" data-f="platform">Telegram</p>
+          <h3 class="channel-card__title" data-f="name">Telegram VIP</h3>
+          <p class="channel-card__plan"><span class="plan-chip" data-f="plan">Desde VIP</span> <span class="channel-card__status" data-f="status">Disponible desde el plan VIP</span></p>
+          <p class="channel-card__does" data-f="does">Seguimiento ampliado de dudas y coordinación de las sesiones 1 a 1.</p>
+          <p class="channel-card__note" data-f="delivery">Tras la activación del plan recibirás el enlace por un medio seguro.</p>
+          <div class="channel-card__action" data-f="action"><a class="btn btn--primary" href="planes.html" data-channel-cta>Mejorar de plan</a></div>
+        </li>
+        <li class="channel-card" id="canal-discord" data-channel="discord" data-min-plan="basic" data-kind="server" data-access="open">
+          <p class="channel-card__platform" data-f="platform">Discord</p>
+          <h3 class="channel-card__title" data-f="name">Discord</h3>
+          <p class="channel-card__plan"><span class="plan-chip" data-f="plan">Todos los planes</span> <span class="channel-card__status" data-f="status">Incluido en tu plan</span></p>
+          <p class="channel-card__does" data-f="does">Servidor con salas por tema. Tu rol según el plan abre salas distintas.</p><ul class="channel-card__roles" aria-label="Roles por plan"><li><span>Básico</span> Salas generales</li><li><span>Pro</span> Salas generales y de clases</li><li><span>VIP</span> Todas las salas</li></ul>
+          <p class="channel-card__note" data-f="delivery">Tras la activación del plan recibirás el enlace por un medio seguro.</p>
+          <div class="channel-card__action" data-f="action"><a class="btn btn--outline-neon btn--pill" href="#acceso" data-channel-cta aria-disabled="true" data-join-url="">Unirme · enlace tras la activación</a></div>
+        </li>
+        <li class="channel-card" id="canal-whatsapp" data-channel="whatsapp" data-min-plan="basic" data-kind="support" data-access="open">
+          <p class="channel-card__platform" data-f="platform">WhatsApp</p>
+          <h3 class="channel-card__title" data-f="name">WhatsApp · Soporte</h3>
+          <p class="channel-card__plan"><span class="plan-chip" data-f="plan">Todos los planes</span> <span class="channel-card__status" data-f="status">Soporte uno a uno</span></p>
+          <p class="channel-card__does" data-f="does">Atención uno a uno sobre pagos, accesos e incidencias. No es una comunidad abierta ni se da asesoramiento de inversión.</p>
+          <p class="channel-card__note" data-f="delivery">Te atendemos solo por el canal oficial.</p>
+          <div class="channel-card__action" data-f="action"><a class="btn btn--outline-neon btn--pill" href="#soporte" data-channel-cta>Ver cómo escribir a soporte</a></div>
+        </li>
+      </ul>
+      <noscript><p class="comm-noscript">Esta es la lista completa de canales. Con JavaScript, los canales de tu plan se marcan como incluidos.</p></noscript>
+    </section>
+
+    <section class="sec sec--bone comm-previews" aria-labelledby="prev-title">
+      <h2 id="prev-title" class="sec__title">Así se ve un espacio</h2>
+      <p class="sec__note">Vista previa ilustrativa con mensajes de ejemplo. No son conversaciones reales.</p>
+      <div class="preview-grid">
+        <figure class="preview-window" aria-label="Ejemplo: panel de canales">
+          <figcaption class="preview-window__bar"><span class="preview-window__title">Panel de canales</span><span class="badge badge--preview">Ejemplo</span></figcaption>
+          <ul class="preview-channels">
+            <li class="is-active"><span class="preview-hash" aria-hidden="true">#</span> bienvenida</li>
+            <li><span class="preview-hash" aria-hidden="true">#</span> dudas-generales</li>
+            <li><span class="preview-hash" aria-hidden="true">#</span> estructura-de-mercado</li>
+            <li><span class="preview-hash" aria-hidden="true">#</span> niveles-y-zonas</li>
+            <li class="is-locked"><span class="preview-hash" aria-hidden="true">#</span> sala-vip <span class="sr-only">(bloqueado)</span></li>
+          </ul>
+        </figure>
+        <figure class="preview-window" aria-label="Ejemplo: conversación">
+          <figcaption class="preview-window__bar"><span class="preview-window__title">Conversación</span><span class="badge badge--preview">Ejemplo</span></figcaption>
+          <ul class="preview-chat">
+            <li class="msg"><span class="msg__avatar" aria-hidden="true"></span><div><p class="msg__who">Alumno</p><p class="msg__text">¿Cómo distingo un máximo relevante de uno menor?</p></div></li>
+            <li class="msg msg--team"><span class="msg__avatar" aria-hidden="true"></span><div><p class="msg__who">Equipo</p><p class="msg__text">Empieza por el marco mayor y mira si el precio reaccionó allí antes.</p></div></li>
+            <li class="msg"><span class="msg__avatar" aria-hidden="true"></span><div><p class="msg__who">Alumno</p><p class="msg__text">Gracias, lo repaso con la clase de estructura.</p></div></li>
+          </ul>
+        </figure>
+      </div>
+    </section>
+
+    <section class="sec sec--graphite comm-norms" aria-labelledby="norms-title">
+      <h2 id="norms-title" class="sec__title">Normas de convivencia</h2>
+      <ul class="norms-list"><li data-f="norm">Respeto entre todos los miembros.</li><li data-f="norm">Sin spam ni publicidad.</li><li data-f="norm">No compartir contenido de pago fuera de la academia.</li><li data-f="norm">Contenido educativo: sin consejos de inversión ni promesas de resultados.</li></ul>
+    </section>
+
+    <section class="sec sec--bone comm-security" id="seguridad" aria-labelledby="sec-title">
+      <div class="security-card">
+        <h2 id="sec-title" class="sec__title">Canales oficiales y seguridad</h2>
+        <p class="sec__lede">Estos son los únicos canales oficiales de Gamma Proyect:</p>
+        <ul class="official-list" data-official-list><li><span data-f="platform">Telegram</span>: <mark class="todo">por definir </mark></li><li><span data-f="platform">Discord</span>: <mark class="todo">por definir </mark></li><li><span data-f="platform">WhatsApp</span>: <mark class="todo">por definir </mark></li><li><span data-f="platform">Correo de soporte</span>: <mark class="todo">por definir </mark></li></ul>
+        <p class="security-card__alert"><strong>El equipo nunca te pedirá dinero, claves ni acceso a tus cuentas.</strong> Si alguien lo hace en nombre de Gamma, no respondas.</p>
+        <p class="security-card__report">Si alguien se hace pasar por el equipo, repórtalo escribiendo al soporte oficial: <a href="#soporte">cómo contactar</a>. Incluye una captura y el nombre del perfil.</p>
+      </div>
+    </section>
+
+    <section class="sec sec--graphite comm-support" id="soporte" aria-labelledby="sup-title">
+      <h2 id="sup-title" class="sec__title">Atención al cliente</h2>
+      <p class="sec__lede">Canal de WhatsApp de soporte uno a uno. No es una comunidad abierta.</p>
+      <div class="support-grid">
+        <div class="support-col"><h3 class="support-col__title">Sirve para</h3><ul><li>Pagos y facturación</li><li>Accesos a la plataforma y a los canales</li><li>Incidencias técnicas</li></ul></div>
+        <div class="support-col support-col--no"><h3 class="support-col__title">No sirve para</h3><ul><li>Asesoramiento de inversión</li><li>Opiniones sobre operaciones concretas</li></ul></div>
+      </div>
+      <p class="support-meta"><span data-support-field="schedule"><mark class="todo">Horario por definir</mark></span> · <span data-support-field="responseTime"><mark class="todo">Tiempo de respuesta por definir</mark></span></p>
+      <a class="btn btn--outline-neon btn--pill" href="#soporte" aria-disabled="true" data-support-cta data-join-url="">Escribir a soporte · enlace por definir</a>
+    </section>
+
+    <p class="comm-disclaimer sec sec--graphite">Contenido educativo. No constituye consejo de inversión. Operar implica riesgo de pérdida.</p>
+  </main>
+
+  <footer class="site-footer sec--graphite">
+    <div class="site-footer__top">
+      <a class="logo" href="index.html"><span data-brand>Gamma Proyect</span></a>
+      <nav aria-label="Pie">
+        <ul>
+          <li><a href="metodo.html">Método</a></li>
+          <li><a href="clases.html">Clases</a></li>
+          <li><a href="bot.html">Bot asistente</a></li>
+          <li><a href="planes.html">Planes</a></li>
+          <li><a href="comunidades.html">Comunidades</a></li>
+          <li><a href="afiliados.html">Afiliados</a></li>
+          <li><a href="recursos.html">Recursos</a></li>
+          <li><a href="legal.html">Legal y riesgo</a></li>
+          <li><a href="legal.html#terminos">Términos</a></li>
+          <li><a href="legal.html#privacidad">Privacidad</a></li>
+          <li><a href="faq.html">FAQ y contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+    <address class="company-data">
+      <span><strong>Razón social:</strong> <mark class="todo">por definir</mark></span>
+      <span><strong>RUC:</strong> <mark class="todo">por definir</mark></span>
+      <span><strong>Soporte:</strong> <mark class="todo">correo y horario por definir</mark></span>
+    </address>
+    <aside class="risk-banner" aria-label="Aviso de riesgo">
+      <strong>Aviso de riesgo.</strong> Operar en mercados financieros conlleva un alto riesgo y puede resultar en la pérdida de todo el capital. Nada de lo publicado en este sitio es seguro ni constituye consejo de inversión o recomendación personalizada. El contenido es únicamente educativo. Los resultados pasados no anticipan resultados futuros.
+    </aside>
+    <p class="site-footer__legal">&copy; <span data-year>2026</span> <span data-brand>Gamma Proyect</span>. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
